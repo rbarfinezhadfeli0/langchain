@@ -1,0 +1,51 @@
+# Documentation: check_imports.py
+
+## File Metadata
+
+- **Path**: `libs/cli/langchain_cli/integration_template/scripts/check_imports.py`
+- **Type**: .py
+- **Size**: 446 bytes
+- **Lines**: 18
+
+## Original Source
+
+```py
+import sys
+import traceback
+from importlib.machinery import SourceFileLoader
+
+if __name__ == "__main__":
+    files = sys.argv[1:]
+    has_failure = False
+    for file in files:
+        try:
+            SourceFileLoader("x", file).load_module()
+        except Exception:
+            has_failure = True
+            print(file)  # noqa: T201
+            traceback.print_exc()
+            print()  # noqa: T201
+
+    sys.exit(1 if has_failure else 0)
+
+```
+
+## Overview
+
+This is a Python source file: `check_imports.py`
+
+- Imports external modules
+
+## Detailed Analysis
+
+## Security & Performance Notes
+
+- No obvious security concerns detected
+
+## Related Files
+
+*To be populated during global analysis phase*
+
+## Testing
+
+Look for tests in `tests/` directories matching `test_check_imports.py` or `libs_cli_langchain_cli_integration_template_scripts_check_imports_test.py`

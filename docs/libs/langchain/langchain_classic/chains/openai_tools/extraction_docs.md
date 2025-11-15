@@ -1,0 +1,122 @@
+# Documentation: extraction.py
+
+## File Metadata
+
+- **Path**: `libs/langchain/langchain_classic/chains/openai_tools/extraction.py`
+- **Type**: .py
+- **Size**: 3403 bytes
+- **Lines**: 80
+
+## Original Source
+
+```py
+from langchain_core._api import deprecated
+from langchain_core.language_models import BaseLanguageModel
+from langchain_core.output_parsers.openai_tools import PydanticToolsParser
+from langchain_core.prompts import ChatPromptTemplate
+from langchain_core.runnables import Runnable
+from langchain_core.utils.function_calling import (
+    convert_to_openai_function as convert_pydantic_to_openai_function,
+)
+from pydantic import BaseModel
+
+_EXTRACTION_TEMPLATE = """Extract and save the relevant entities mentioned \
+in the following passage together with their properties.
+
+If a property is not present and is not required in the function parameters, do not include it in the output."""  # noqa: E501
+
+
+@deprecated(
+    since="0.1.14",
+    message=(
+        "LangChain has introduced a method called `with_structured_output` that"
+        "is available on ChatModels capable of tool calling."
+        "You can read more about the method here: "
+        "<https://docs.langchain.com/oss/python/langchain/models#structured-outputs>. "
+        "Please follow our extraction use case documentation for more guidelines"
+        "on how to do information extraction with LLMs."
+        "<https://python.langchain.com/docs/use_cases/extraction/>. "
+        "with_structured_output does not currently support a list of pydantic schemas. "
+        "If this is a blocker or if you notice other issues, please provide "
+        "feedback here:"
+        "<https://github.com/langchain-ai/langchain/discussions/18154>"
+    ),
+    removal="1.0",
+    alternative=(
+        """
+            from pydantic import BaseModel, Field
+            from langchain_anthropic import ChatAnthropic
+
+            class Joke(BaseModel):
+                setup: str = Field(description="The setup of the joke")
+                punchline: str = Field(description="The punchline to the joke")
+
+            # Or any other chat model that supports tools.
+            # Please reference to the documentation of structured_output
+            # to see an up to date list of which models support
+            # with_structured_output.
+            model = ChatAnthropic(model="claude-opus-4-1-20250805", temperature=0)
+            structured_model = model.with_structured_output(Joke)
+            structured_model.invoke("Tell me a joke about cats.
+                Make sure to call the Joke function.")
+            """
+    ),
+)
+def create_extraction_chain_pydantic(
+    pydantic_schemas: list[type[BaseModel]] | type[BaseModel],
+    llm: BaseLanguageModel,
+    system_message: str = _EXTRACTION_TEMPLATE,
+) -> Runnable:
+    """Creates a chain that extracts information from a passage.
+
+    Args:
+        pydantic_schemas: The schema of the entities to extract.
+        llm: The language model to use.
+        system_message: The system message to use for extraction.
+
+    Returns:
+        A runnable that extracts information from a passage.
+    """
+    if not isinstance(pydantic_schemas, list):
+        pydantic_schemas = [pydantic_schemas]
+    prompt = ChatPromptTemplate.from_messages(
+        [
+            ("system", system_message),
+            ("user", "{input}"),
+        ],
+    )
+    functions = [convert_pydantic_to_openai_function(p) for p in pydantic_schemas]
+    tools = [{"type": "function", "function": d} for d in functions]
+    model = llm.bind(tools=tools)
+    return prompt | model | PydanticToolsParser(tools=pydantic_schemas)
+
+```
+
+## Overview
+
+This is a Python source file: `extraction.py`
+
+- Contains class definitions
+- Contains function definitions
+- Imports external modules
+
+### Module Documentation
+
+Extract and save the relevant entities mentioned \
+in the following passage together with their properties.
+
+If a property is not present and is not required in the function parameters, do not include it in the output.
+
+## Detailed Analysis
+
+## Security & Performance Notes
+
+- No obvious security concerns detected
+
+## Related Files
+
+*To be populated during global analysis phase*
+
+## Testing
+
+Look for tests in `tests/` directories matching `test_extraction.py` or `libs_langchain_langchain_classic_chains_openai_tools_extraction_test.py`

@@ -1,0 +1,71 @@
+# Documentation: test_path.py
+
+## File Metadata
+
+- **Path**: `libs/core/tests/unit_tests/_api/test_path.py`
+- **Type**: .py
+- **Size**: 851 bytes
+- **Lines**: 28
+
+## Original Source
+
+```py
+from pathlib import Path
+
+from langchain_core._api import path
+
+HERE = Path(__file__).parent
+
+ROOT = HERE.parent.parent.parent
+
+
+def test_as_import_path() -> None:
+    """Test that the path is converted to a LangChain import path."""
+    # Verify that default paths are correct
+
+    # if editable install, check directory structure
+    if path.PACKAGE_DIR == ROOT / "langchain_core":
+        assert path.PACKAGE_DIR == ROOT / "langchain_core"
+
+    # Verify that as import path works correctly
+    assert path.as_import_path(HERE, relative_to=ROOT) == "tests.unit_tests._api"
+    assert (
+        path.as_import_path(__file__, relative_to=ROOT)
+        == "tests.unit_tests._api.test_path"
+    )
+    assert (
+        path.as_import_path(__file__, suffix="create_agent", relative_to=ROOT)
+        == "tests.unit_tests._api.test_path.create_agent"
+    )
+
+```
+
+## Overview
+
+This is a Python source file: `test_path.py`
+
+- Contains function definitions
+- Imports external modules
+
+### Module Documentation
+
+Test that the path is converted to a LangChain import path.
+
+## Detailed Analysis
+
+### Functions
+
+#### `test_as_import_path()`
+- Returns: `None`
+
+## Security & Performance Notes
+
+- No obvious security concerns detected
+
+## Related Files
+
+*To be populated during global analysis phase*
+
+## Testing
+
+This file contains tests.

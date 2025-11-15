@@ -1,0 +1,24 @@
+# Keywords: azureml_endpoint.py
+
+**Source File**: `libs/langchain/langchain_classic/chat_models/azureml_endpoint.py`
+
+## Extracted Keywords
+
+Total keywords: 3
+
+### Any
+
+from langchain_classic
+
+- Imported module/class
+- Defined in: [libs/langchain/langchain_classic/chat_models/azureml_endpoint.py](../azureml_endpoint_docs.md)
+
+### DEPRECATED_LOOKUP
+
+- Constant
+- Defined in: [libs/langchain/langchain_classic/chat_models/azureml_endpoint.py](../azureml_endpoint_docs.md)
+
+### TYPE_CHECKING
+
+- Imported module/class
+- Defined in: [libs/langchain/langchain_classic/chat_models/azureml_endpoint.py](../azureml_endpoint_docs.md)

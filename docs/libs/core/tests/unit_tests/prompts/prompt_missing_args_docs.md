@@ -1,0 +1,32 @@
+# Documentation: prompt_missing_args.json
+
+## File Metadata
+
+- **Path**: `libs/core/tests/unit_tests/prompts/prompt_missing_args.json`
+- **Type**: .json
+- **Size**: 32 bytes
+- **Lines**: 3
+
+## Original Source
+
+```json
+{
+  "input_variables": ["foo"]
+}
+```
+
+## Overview
+
+This is a configuration file in JSON format.
+
+## Security & Performance Notes
+
+- No obvious security concerns detected
+
+## Related Files
+
+*To be populated during global analysis phase*
+
+## Testing
+
+Look for tests in `tests/` directories matching `test_prompt_missing_args.json` or `libs_core_tests_unit_tests_prompts_prompt_missing_args.json_test.py`

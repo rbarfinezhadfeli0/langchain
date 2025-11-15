@@ -1,0 +1,32 @@
+# Keywords: basic_chat.prompty
+
+**Source File**: `libs/partners/prompty/tests/unit_tests/prompts/basic_chat.prompty`
+
+## Extracted Keywords
+
+Total keywords: 5
+
+### answer
+
+- Appears 2 times
+- Defined in: [libs/partners/prompty/tests/unit_tests/prompts/basic_chat.prompty](../basic_chat_docs.md)
+
+### assistant
+
+- Appears 2 times
+- Defined in: [libs/partners/prompty/tests/unit_tests/prompts/basic_chat.prompty](../basic_chat_docs.md)
+
+### chat
+
+- Appears 2 times
+- Defined in: [libs/partners/prompty/tests/unit_tests/prompts/basic_chat.prompty](../basic_chat_docs.md)
+
+### chat_history
+
+- Appears 3 times
+- Defined in: [libs/partners/prompty/tests/unit_tests/prompts/basic_chat.prompty](../basic_chat_docs.md)
+
+### questions
+
+- Appears 2 times
+- Defined in: [libs/partners/prompty/tests/unit_tests/prompts/basic_chat.prompty](../basic_chat_docs.md)
