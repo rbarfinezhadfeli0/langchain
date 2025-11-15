@@ -1,0 +1,78 @@
+# File Documentation: libs/langchain/langchain_classic/evaluation/criteria/prompt.py
+
+## File Metadata
+
+- **Path**: `libs/langchain/langchain_classic/evaluation/criteria/prompt.py`
+- **Filename**: `prompt.py`
+- **Extension**: `.py`
+- **Size**: 1,769 bytes
+- **Last Modified**: 1763174972.0
+
+## Purpose
+
+This file is part of the LangChain repository at `libs/langchain/langchain_classic/evaluation/criteria/prompt.py`.
+
+## Original Source
+
+```py
+# Credit to https://github.com/openai/evals/tree/main
+
+from langchain_core.prompts import PromptTemplate
+
+template = """You are assessing a submitted answer on a given task or input based on a set of criteria. Here is the data:
+[BEGIN DATA]
+***
+[Input]: {input}
+***
+[Submission]: {output}
+***
+[Criteria]: {criteria}
+***
+[END DATA]
+Does the submission meet the Criteria? First, write out in a step by step manner your reasoning about each criterion to be sure that your conclusion is correct. Avoid simply stating the correct answers at the outset. Then print only the single character "Y" or "N" (without quotes or punctuation) on its own line corresponding to the correct answer of whether the submission meets all criteria. At the end, repeat just the letter again by itself on a new line."""  # noqa: E501
+
+PROMPT = PromptTemplate(
+    input_variables=["input", "output", "criteria"], template=template
+)
+
+template = """You are assessing a submitted answer on a given task or input based on a set of criteria. Here is the data:
+[BEGIN DATA]
+***
+[Input]: {input}
+***
+[Submission]: {output}
+***
+[Criteria]: {criteria}
+***
+[Reference]: {reference}
+***
+[END DATA]
+Does the submission meet the Criteria? First, write out in a step by step manner your reasoning about each criterion to be sure that your conclusion is correct. Avoid simply stating the correct answers at the outset. Then print only the single character "Y" or "N" (without quotes or punctuation) on its own line corresponding to the correct answer of whether the submission meets all criteria. At the end, repeat just the letter again by itself on a new line."""  # noqa: E501
+
+PROMPT_WITH_REFERENCES = PromptTemplate(
+    input_variables=["input", "output", "criteria", "reference"], template=template
+)
+
+```
+
+## High-Level Overview
+
+**File**: `libs/langchain/langchain_classic/evaluation/criteria/prompt.py`
+
+This file contains 38 lines of code/content.
+
+### Python File Analysis
+
+#### Imports
+
+This file imports from the following modules:
+
+- `langchain_core.prompts import PromptTemplate`
+
+## Related Files
+
+- **Source**: [libs/langchain/langchain_classic/evaluation/criteria/prompt.py](../../../../../libs/langchain/langchain_classic/evaluation/criteria/prompt.py)
+- **Keyword Index**: [prompt.py_kw.md](./prompt.py_kw.md)
+- **Parent Folder Documentation**: [doc.md](./doc.md)
+- **Parent Folder Index**: [index.md](./index.md)
+

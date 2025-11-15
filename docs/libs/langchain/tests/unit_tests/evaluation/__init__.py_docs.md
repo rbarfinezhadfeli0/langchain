@@ -1,0 +1,40 @@
+# File Documentation: libs/langchain/tests/unit_tests/evaluation/__init__.py
+
+## File Metadata
+
+- **Path**: `libs/langchain/tests/unit_tests/evaluation/__init__.py`
+- **Filename**: `__init__.py`
+- **Extension**: `.py`
+- **Size**: 48 bytes
+- **Last Modified**: 1763174972.0
+
+## Purpose
+
+This file is part of the LangChain repository at `libs/langchain/tests/unit_tests/evaluation/__init__.py`.
+
+## Original Source
+
+```py
+"""New unit tests for the evaluation module."""
+
+```
+
+## High-Level Overview
+
+**File**: `libs/langchain/tests/unit_tests/evaluation/__init__.py`
+
+This file contains 2 lines of code/content.
+
+### Python File Analysis
+
+#### Documentation
+
+This file contains 1 docstring(s) providing inline documentation.
+
+## Related Files
+
+- **Source**: [libs/langchain/tests/unit_tests/evaluation/__init__.py](../../../../../libs/langchain/tests/unit_tests/evaluation/__init__.py)
+- **Keyword Index**: [__init__.py_kw.md](./__init__.py_kw.md)
+- **Parent Folder Documentation**: [doc.md](./doc.md)
+- **Parent Folder Index**: [index.md](./index.md)
+

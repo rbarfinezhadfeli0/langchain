@@ -1,0 +1,54 @@
+# File Documentation: libs/partners/groq/scripts/lint_imports.sh
+
+## File Metadata
+
+- **Path**: `libs/partners/groq/scripts/lint_imports.sh`
+- **Filename**: `lint_imports.sh`
+- **Extension**: `.sh`
+- **Size**: 399 bytes
+- **Last Modified**: 1763174973.0
+
+## Purpose
+
+This file is part of the LangChain repository at `libs/partners/groq/scripts/lint_imports.sh`.
+
+## Original Source
+
+```sh
+#!/bin/bash
+
+set -eu
+
+# Initialize a variable to keep track of errors
+errors=0
+
+# make sure not importing from langchain or langchain_experimental
+git --no-pager grep '^from langchain\.' . && errors=$((errors+1))
+git --no-pager grep '^from langchain_experimental\.' . && errors=$((errors+1))
+
+# Decide on an exit status based on the errors
+if [ "$errors" -gt 0 ]; then
+    exit 1
+else
+    exit 0
+fi
+
+```
+
+## High-Level Overview
+
+**File**: `libs/partners/groq/scripts/lint_imports.sh`
+
+This file contains 18 lines of code/content.
+
+### File Analysis
+
+This file contains 18 lines.
+
+## Related Files
+
+- **Source**: [libs/partners/groq/scripts/lint_imports.sh](../../../../libs/partners/groq/scripts/lint_imports.sh)
+- **Keyword Index**: [lint_imports.sh_kw.md](./lint_imports.sh_kw.md)
+- **Parent Folder Documentation**: [doc.md](./doc.md)
+- **Parent Folder Index**: [index.md](./index.md)
+

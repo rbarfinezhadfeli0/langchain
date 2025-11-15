@@ -1,0 +1,32 @@
+# Keyword Map: libs/cli/langchain_cli/integration_template/Makefile
+
+## File Path and Links
+
+- **Source File**: [libs/cli/langchain_cli/integration_template/Makefile](../../../../libs/cli/langchain_cli/integration_template/Makefile)
+- **Documentation**: [Makefile_docs.md](./Makefile_docs.md)
+- **Parent Folder**: [index.md](./index.md)
+
+## Keywords
+
+This file contains 8 unique keywords:
+
+| Keyword | Description | Link |
+|---------|-------------|------|
+| `AND` | Constant or configuration key | [docs](./Makefile_docs.md) |
+| `FORMATTING` | Constant or configuration key | [docs](./Makefile_docs.md) |
+| `HELP` | Constant or configuration key | [docs](./Makefile_docs.md) |
+| `LINTING` | Constant or configuration key | [docs](./Makefile_docs.md) |
+| `MYPY_CACHE` | Constant or configuration key | [docs](./Makefile_docs.md) |
+| `PHONY` | Constant or configuration key | [docs](./Makefile_docs.md) |
+| `PYTHON_FILES` | Constant or configuration key | [docs](./Makefile_docs.md) |
+| `TEST_FILE` | Constant or configuration key | [docs](./Makefile_docs.md) |
+
+## Keyword Categories
+
+Keywords in this file include:
+
+- **Definitions**: Classes, functions, and other defined symbols
+- **Imports**: External dependencies and modules
+- **Constants**: Configuration values and constants
+- **Identifiers**: Other significant identifiers
+

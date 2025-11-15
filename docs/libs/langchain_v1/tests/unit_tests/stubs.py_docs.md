@@ -1,0 +1,108 @@
+# File Documentation: libs/langchain_v1/tests/unit_tests/stubs.py
+
+## File Metadata
+
+- **Path**: `libs/langchain_v1/tests/unit_tests/stubs.py`
+- **Filename**: `stubs.py`
+- **Extension**: `.py`
+- **Size**: 1,277 bytes
+- **Last Modified**: 1763174972.0
+
+## Purpose
+
+This file is part of the LangChain repository at `libs/langchain_v1/tests/unit_tests/stubs.py`.
+
+## Original Source
+
+```py
+from typing import Any
+
+from langchain_core.documents import Document
+from langchain_core.messages import AIMessage, AIMessageChunk, HumanMessage
+
+
+class AnyStr(str):
+    __slots__ = ()
+
+    def __eq__(self, other: object) -> bool:
+        return isinstance(other, str)
+
+
+# The code below creates version of pydantic models
+# that will work in unit tests with AnyStr as id field
+# Please note that the `id` field is assigned AFTER the model is created
+# to workaround an issue with pydantic ignoring the __eq__ method on
+# subclassed strings.
+
+
+def _AnyIdDocument(**kwargs: Any) -> Document:
+    """Create a document with an id field."""
+    message = Document(**kwargs)
+    message.id = AnyStr()
+    return message
+
+
+def _AnyIdAIMessage(**kwargs: Any) -> AIMessage:
+    """Create ai message with an any id field."""
+    message = AIMessage(**kwargs)
+    message.id = AnyStr()
+    return message
+
+
+def _AnyIdAIMessageChunk(**kwargs: Any) -> AIMessageChunk:
+    """Create ai message with an any id field."""
+    message = AIMessageChunk(**kwargs)
+    message.id = AnyStr()
+    return message
+
+
+def _AnyIdHumanMessage(**kwargs: Any) -> HumanMessage:
+    """Create a human with an any id field."""
+    message = HumanMessage(**kwargs)
+    message.id = AnyStr()
+    return message
+
+```
+
+## High-Level Overview
+
+**File**: `libs/langchain_v1/tests/unit_tests/stubs.py`
+
+This file contains 47 lines of code/content.
+
+### Python File Analysis
+
+#### Imports
+
+This file imports from the following modules:
+
+- `typing import Any`
+- `langchain_core.documents import Document`
+- `langchain_core.messages import AIMessage, AIMessageChunk, HumanMessage`
+
+#### Classes
+
+This file defines the following classes:
+
+- `AnyStr`
+
+#### Functions
+
+This file defines the following functions:
+
+- `_AnyIdDocument(**kwargs: Any)`
+- `_AnyIdAIMessage(**kwargs: Any)`
+- `_AnyIdAIMessageChunk(**kwargs: Any)`
+- `_AnyIdHumanMessage(**kwargs: Any)`
+
+#### Documentation
+
+This file contains 4 docstring(s) providing inline documentation.
+
+## Related Files
+
+- **Source**: [libs/langchain_v1/tests/unit_tests/stubs.py](../../../../libs/langchain_v1/tests/unit_tests/stubs.py)
+- **Keyword Index**: [stubs.py_kw.md](./stubs.py_kw.md)
+- **Parent Folder Documentation**: [doc.md](./doc.md)
+- **Parent Folder Index**: [index.md](./index.md)
+

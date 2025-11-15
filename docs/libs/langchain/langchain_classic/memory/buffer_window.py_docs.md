@@ -1,0 +1,114 @@
+# File Documentation: libs/langchain/langchain_classic/memory/buffer_window.py
+
+## File Metadata
+
+- **Path**: `libs/langchain/langchain_classic/memory/buffer_window.py`
+- **Filename**: `buffer_window.py`
+- **Extension**: `.py`
+- **Size**: 1,970 bytes
+- **Last Modified**: 1763174972.0
+
+## Purpose
+
+This file is part of the LangChain repository at `libs/langchain/langchain_classic/memory/buffer_window.py`.
+
+## Original Source
+
+```py
+from typing import Any
+
+from langchain_core._api import deprecated
+from langchain_core.messages import BaseMessage, get_buffer_string
+from typing_extensions import override
+
+from langchain_classic.memory.chat_memory import BaseChatMemory
+
+
+@deprecated(
+    since="0.3.1",
+    removal="1.0.0",
+    message=(
+        "Please see the migration guide at: "
+        "https://python.langchain.com/docs/versions/migrating_memory/"
+    ),
+)
+class ConversationBufferWindowMemory(BaseChatMemory):
+    """Use to keep track of the last k turns of a conversation.
+
+    If the number of messages in the conversation is more than the maximum number
+    of messages to keep, the oldest messages are dropped.
+    """
+
+    human_prefix: str = "Human"
+    ai_prefix: str = "AI"
+    memory_key: str = "history"
+    k: int = 5
+    """Number of messages to store in buffer."""
+
+    @property
+    def buffer(self) -> str | list[BaseMessage]:
+        """String buffer of memory."""
+        return self.buffer_as_messages if self.return_messages else self.buffer_as_str
+
+    @property
+    def buffer_as_str(self) -> str:
+        """Exposes the buffer as a string in case return_messages is False."""
+        messages = self.chat_memory.messages[-self.k * 2 :] if self.k > 0 else []
+        return get_buffer_string(
+            messages,
+            human_prefix=self.human_prefix,
+            ai_prefix=self.ai_prefix,
+        )
+
+    @property
+    def buffer_as_messages(self) -> list[BaseMessage]:
+        """Exposes the buffer as a list of messages in case return_messages is True."""
+        return self.chat_memory.messages[-self.k * 2 :] if self.k > 0 else []
+
+    @property
+    def memory_variables(self) -> list[str]:
+        """Will always return list of memory variables."""
+        return [self.memory_key]
+
+    @override
+    def load_memory_variables(self, inputs: dict[str, Any]) -> dict[str, Any]:
+        """Return history buffer."""
+        return {self.memory_key: self.buffer}
+
+```
+
+## High-Level Overview
+
+**File**: `libs/langchain/langchain_classic/memory/buffer_window.py`
+
+This file contains 60 lines of code/content.
+
+### Python File Analysis
+
+#### Imports
+
+This file imports from the following modules:
+
+- `typing import Any`
+- `langchain_core._api import deprecated`
+- `langchain_core.messages import BaseMessage, get_buffer_string`
+- `typing_extensions import override`
+- `langchain_classic.memory.chat_memory import BaseChatMemory`
+
+#### Classes
+
+This file defines the following classes:
+
+- `ConversationBufferWindowMemory`
+
+#### Documentation
+
+This file contains 7 docstring(s) providing inline documentation.
+
+## Related Files
+
+- **Source**: [libs/langchain/langchain_classic/memory/buffer_window.py](../../../../libs/langchain/langchain_classic/memory/buffer_window.py)
+- **Keyword Index**: [buffer_window.py_kw.md](./buffer_window.py_kw.md)
+- **Parent Folder Documentation**: [doc.md](./doc.md)
+- **Parent Folder Index**: [index.md](./index.md)
+
