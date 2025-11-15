@@ -1,0 +1,146 @@
+# Keywords: libs/partners/anthropic/langchain_anthropic/middleware/__init__.py
+
+## Extracted Keywords and Identifiers
+
+This file contains keywords, classes, functions, and important identifiers found in `libs/partners/anthropic/langchain_anthropic/middleware/__init__.py`.
+
+---
+
+### Imports
+
+#### `langchain_anthropic.middleware.anthropic_tools.FilesystemClaudeMemoryMiddleware`
+
+- **Type**: import
+- **Description**: Imported module or function: langchain_anthropic.middleware.anthropic_tools.FilesystemClaudeMemoryMiddleware
+
+#### `langchain_anthropic.middleware.anthropic_tools.FilesystemClaudeTextEditorMiddleware`
+
+- **Type**: import
+- **Description**: Imported module or function: langchain_anthropic.middleware.anthropic_tools.FilesystemClaudeTextEditorMiddleware
+
+#### `langchain_anthropic.middleware.anthropic_tools.StateClaudeMemoryMiddleware`
+
+- **Type**: import
+- **Description**: Imported module or function: langchain_anthropic.middleware.anthropic_tools.StateClaudeMemoryMiddleware
+
+#### `langchain_anthropic.middleware.anthropic_tools.StateClaudeTextEditorMiddleware`
+
+- **Type**: import
+- **Description**: Imported module or function: langchain_anthropic.middleware.anthropic_tools.StateClaudeTextEditorMiddleware
+
+#### `langchain_anthropic.middleware.bash.ClaudeBashToolMiddleware`
+
+- **Type**: import
+- **Description**: Imported module or function: langchain_anthropic.middleware.bash.ClaudeBashToolMiddleware
+
+#### `langchain_anthropic.middleware.file_search.StateFileSearchMiddleware`
+
+- **Type**: import
+- **Description**: Imported module or function: langchain_anthropic.middleware.file_search.StateFileSearchMiddleware
+
+#### `langchain_anthropic.middleware.prompt_caching.AnthropicPromptCachingMiddleware`
+
+- **Type**: import
+- **Description**: Imported module or function: langchain_anthropic.middleware.prompt_caching.AnthropicPromptCachingMiddleware
+
+### Identifiers
+
+#### `Anthropic`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/langchain_anthropic/middleware/__init__.py
+
+#### `AnthropicPromptCachingMiddleware`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/langchain_anthropic/middleware/__init__.py
+
+#### `ClaudeBashToolMiddleware`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/langchain_anthropic/middleware/__init__.py
+
+#### `FilesystemClaudeMemoryMiddleware`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/langchain_anthropic/middleware/__init__.py
+
+#### `FilesystemClaudeTextEditorMiddleware`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/langchain_anthropic/middleware/__init__.py
+
+#### `Middleware`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/langchain_anthropic/middleware/__init__.py
+
+#### `StateClaudeMemoryMiddleware`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/langchain_anthropic/middleware/__init__.py
+
+#### `StateClaudeTextEditorMiddleware`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/langchain_anthropic/middleware/__init__.py
+
+#### `StateFileSearchMiddleware`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/langchain_anthropic/middleware/__init__.py
+
+#### `__all__`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/langchain_anthropic/middleware/__init__.py
+
+#### `anthropic_tools`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/langchain_anthropic/middleware/__init__.py
+
+#### `bash`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/langchain_anthropic/middleware/__init__.py
+
+#### `file_search`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/langchain_anthropic/middleware/__init__.py
+
+#### `from`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/langchain_anthropic/middleware/__init__.py
+
+#### `import`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/langchain_anthropic/middleware/__init__.py
+
+#### `langchain_anthropic`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/langchain_anthropic/middleware/__init__.py
+
+#### `middleware`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/langchain_anthropic/middleware/__init__.py
+
+#### `models`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/langchain_anthropic/middleware/__init__.py
+
+#### `prompt_caching`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/langchain_anthropic/middleware/__init__.py
+
+
+---
+
+*Generated by World's Best Repo Book Generator v1.0.0*

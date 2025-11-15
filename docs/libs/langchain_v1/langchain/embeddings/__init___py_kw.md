@@ -1,0 +1,186 @@
+# Keywords: libs/langchain_v1/langchain/embeddings/__init__.py
+
+## Extracted Keywords and Identifiers
+
+This file contains keywords, classes, functions, and important identifiers found in `libs/langchain_v1/langchain/embeddings/__init__.py`.
+
+---
+
+### Imports
+
+#### `langchain.embeddings.base.init_embeddings`
+
+- **Type**: import
+- **Description**: Imported module or function: langchain.embeddings.base.init_embeddings
+
+#### `langchain_core.embeddings.Embeddings`
+
+- **Type**: import
+- **Description**: Imported module or function: langchain_core.embeddings.Embeddings
+
+### Identifiers
+
+#### `CacheBackedEmbeddings`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain_v1/langchain/embeddings/__init__.py
+
+#### `Embeddings`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain_v1/langchain/embeddings/__init__.py
+
+#### `Modules`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain_v1/langchain/embeddings/__init__.py
+
+#### `With`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain_v1/langchain/embeddings/__init__.py
+
+#### `__all__`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain_v1/langchain/embeddings/__init__.py
+
+#### `__init__`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain_v1/langchain/embeddings/__init__.py
+
+#### `base`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain_v1/langchain/embeddings/__init__.py
+
+#### `bdf1cd383ce36dc18381a3bf3fb0a579337a32b5`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain_v1/langchain/embeddings/__init__.py
+
+#### `blob`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain_v1/langchain/embeddings/__init__.py
+
+#### `classic`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain_v1/langchain/embeddings/__init__.py
+
+#### `community`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain_v1/langchain/embeddings/__init__.py
+
+#### `embeddings`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain_v1/langchain/embeddings/__init__.py
+
+#### `from`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain_v1/langchain/embeddings/__init__.py
+
+#### `github`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain_v1/langchain/embeddings/__init__.py
+
+#### `https`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain_v1/langchain/embeddings/__init__.py
+
+#### `import`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain_v1/langchain/embeddings/__init__.py
+
+#### `inform`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain_v1/langchain/embeddings/__init__.py
+
+#### `init_embeddings`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain_v1/langchain/embeddings/__init__.py
+
+#### `langchain`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain_v1/langchain/embeddings/__init__.py
+
+#### `langchain_core`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain_v1/langchain/embeddings/__init__.py
+
+#### `libs`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain_v1/langchain/embeddings/__init__.py
+
+#### `list`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain_v1/langchain/embeddings/__init__.py
+
+#### `migration`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain_v1/langchain/embeddings/__init__.py
+
+#### `models`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain_v1/langchain/embeddings/__init__.py
+
+#### `modules`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain_v1/langchain/embeddings/__init__.py
+
+#### `moved`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain_v1/langchain/embeddings/__init__.py
+
+#### `release`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain_v1/langchain/embeddings/__init__.py
+
+#### `several`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain_v1/langchain/embeddings/__init__.py
+
+#### `such`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain_v1/langchain/embeddings/__init__.py
+
+#### `warning`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain_v1/langchain/embeddings/__init__.py
+
+#### `were`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain_v1/langchain/embeddings/__init__.py
+
+#### `your`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain_v1/langchain/embeddings/__init__.py
+
+
+---
+
+*Generated by World's Best Repo Book Generator v1.0.0*

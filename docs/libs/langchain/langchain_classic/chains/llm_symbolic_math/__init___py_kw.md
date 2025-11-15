@@ -1,0 +1,169 @@
+# Keywords: libs/langchain/langchain_classic/chains/llm_symbolic_math/__init__.py
+
+## Extracted Keywords and Identifiers
+
+This file contains keywords, classes, functions, and important identifiers found in `libs/langchain/langchain_classic/chains/llm_symbolic_math/__init__.py`.
+
+---
+
+### Functions
+
+#### `__getattr__`
+
+- **Type**: function
+- **Description**: Raise an error on import since is deprecated.
+- **Line**: 1
+- **Reference**: [libs/langchain/langchain_classic/chains/llm_symbolic_math/__init__.py:1](../libs/langchain/langchain_classic/chains/llm_symbolic_math/__init___docs.md)
+- **Arguments**: `_`
+
+### Identifiers
+
+#### `AttributeError`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/chains/llm_symbolic_math/__init__.py
+
+#### `LLMSymbolicMathChain`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/chains/llm_symbolic_math/__init__.py
+
+#### `None`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/chains/llm_symbolic_math/__init__.py
+
+#### `Raise`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/chains/llm_symbolic_math/__init__.py
+
+#### `This`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/chains/llm_symbolic_math/__init__.py
+
+#### `access`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/chains/llm_symbolic_math/__init__.py
+
+#### `base`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/chains/llm_symbolic_math/__init__.py
+
+#### `been`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/chains/llm_symbolic_math/__init__.py
+
+#### `code`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/chains/llm_symbolic_math/__init__.py
+
+#### `deprecated`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/chains/llm_symbolic_math/__init__.py
+
+#### `details`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/chains/llm_symbolic_math/__init__.py
+
+#### `discussions`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/chains/llm_symbolic_math/__init__.py
+
+#### `error`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/chains/llm_symbolic_math/__init__.py
+
+#### `experimental`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/chains/llm_symbolic_math/__init__.py
+
+#### `from`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/chains/llm_symbolic_math/__init__.py
+
+#### `github`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/chains/llm_symbolic_math/__init__.py
+
+#### `https`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/chains/llm_symbolic_math/__init__.py
+
+#### `import`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/chains/llm_symbolic_math/__init__.py
+
+#### `install`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/chains/llm_symbolic_math/__init__.py
+
+#### `langchain`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/chains/llm_symbolic_math/__init__.py
+
+#### `langchain_experimental`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/chains/llm_symbolic_math/__init__.py
+
+#### `llm_symbolic_math`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/chains/llm_symbolic_math/__init__.py
+
+#### `module`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/chains/llm_symbolic_math/__init__.py
+
+#### `more`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/chains/llm_symbolic_math/__init__.py
+
+#### `moved`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/chains/llm_symbolic_math/__init__.py
+
+#### `raise`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/chains/llm_symbolic_math/__init__.py
+
+#### `since`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/chains/llm_symbolic_math/__init__.py
+
+#### `this`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/chains/llm_symbolic_math/__init__.py
+
+#### `with`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/chains/llm_symbolic_math/__init__.py
+
+
+---
+
+*Generated by World's Best Repo Book Generator v1.0.0*

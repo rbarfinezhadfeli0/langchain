@@ -1,0 +1,198 @@
+# Documentation: libs/core/langchain_core/outputs/generation.py
+
+## File Metadata
+- **Path**: `libs/core/langchain_core/outputs/generation.py`
+- **Type**: .py
+- **Size**: 2564 bytes (2.50 KB)
+- **Lines**: 81
+- **Last Modified**: 1763196664.0
+
+---
+
+## Original Source
+
+```py
+"""Generation output schema."""
+
+from __future__ import annotations
+
+from typing import Any, Literal
+
+from langchain_core.load import Serializable
+from langchain_core.utils._merge import merge_dicts
+
+
+class Generation(Serializable):
+    """A single text generation output.
+
+    Generation represents the response from an "old-fashioned" LLM (string-in,
+    string-out) that generates regular text (not chat messages).
+
+    This model is used internally by chat model and will eventually
+    be mapped to a more general `LLMResult` object, and then projected into
+    an `AIMessage` object.
+
+    LangChain users working with chat models will usually access information via
+    `AIMessage` (returned from runnable interfaces) or `LLMResult` (available
+    via callbacks). Please refer to `AIMessage` and `LLMResult` for more information.
+    """
+
+    text: str
+    """Generated text output."""
+
+    generation_info: dict[str, Any] | None = None
+    """Raw response from the provider.
+
+    May include things like the reason for finishing or token log probabilities.
+    """
+    type: Literal["Generation"] = "Generation"
+    """Type is used exclusively for serialization purposes.
+
+    Set to "Generation" for this class.
+    """
+
+    @classmethod
+    def is_lc_serializable(cls) -> bool:
+        """Return `True` as this class is serializable."""
+        return True
+
+    @classmethod
+    def get_lc_namespace(cls) -> list[str]:
+        """Get the namespace of the LangChain object.
+
+        Returns:
+            `["langchain", "schema", "output"]`
+        """
+        return ["langchain", "schema", "output"]
+
+
+class GenerationChunk(Generation):
+    """`GenerationChunk`, which can be concatenated with other Generation chunks."""
+
+    def __add__(self, other: GenerationChunk) -> GenerationChunk:
+        """Concatenate two `GenerationChunk`s.
+
+        Args:
+            other: Another `GenerationChunk` to concatenate with.
+
+        Raises:
+            TypeError: If other is not a `GenerationChunk`.
+
+        Returns:
+            A new `GenerationChunk` concatenated from self and other.
+        """
+        if isinstance(other, GenerationChunk):
+            generation_info = merge_dicts(
+                self.generation_info or {},
+                other.generation_info or {},
+            )
+            return GenerationChunk(
+                text=self.text + other.text,
+                generation_info=generation_info or None,
+            )
+        msg = f"unsupported operand type(s) for +: '{type(self)}' and '{type(other)}'"
+        raise TypeError(msg)
+
+```
+
+---
+
+## High-Level Overview
+
+**Module Description:**
+Generation output schema.
+
+**Summary:**
+- **Imports**: 5 modules/functions imported
+- **Classes**: 2 class definitions
+- **Functions**: 3 function definitions
+
+---
+
+## Detailed Walkthrough
+
+### Classes
+
+#### `Generation` (line 11)
+
+A single text generation output.
+
+Generation represents the response from an "old-fashioned" LLM (string-in,
+string-out) that generates regular text (not chat messages).
+
+This model is used internally by chat model and will eventually
+be mapped to a more general `LLMResult` object, and then projected into
+an `AIMessage` object.
+
+LangChain users working with chat models will usually access information via
+`AIMessage` (returned from runnable interfaces) or `LLMResult` (available
+via callbacks). Pl
+
+**Methods**: `is_lc_serializable`, `get_lc_namespace`
+
+#### `GenerationChunk` (line 55)
+
+`GenerationChunk`, which can be concatenated with other Generation chunks.
+
+**Methods**: `__add__`
+
+### Functions
+
+#### `is_lc_serializable(cls)` (line 41)
+
+Return `True` as this class is serializable.
+
+#### `get_lc_namespace(cls)` (line 46)
+
+Get the namespace of the LangChain object.
+
+Returns:
+    `["langchain", "schema", "output"]`
+
+#### `__add__(self, other)` (line 58)
+
+Concatenate two `GenerationChunk`s.
+
+Args:
+    other: Another `GenerationChunk` to concatenate with.
+
+Raises:
+    TypeError: If other is not a `GenerationChunk`.
+
+Returns:
+    A new `GenerationChunk` concatenated from self and other.
+
+### Dependencies
+
+**Imported modules:**
+- `__future__.annotations`
+- `langchain_core.load.Serializable`
+- `langchain_core.utils._merge.merge_dicts`
+- `typing.Any`
+- `typing.Literal`
+
+---
+
+## Usage & Examples
+
+Import and use this module in your Python code.
+
+---
+
+## Related Files
+
+<!-- Links to related files will be added during index generation -->
+
+---
+
+## Testing & Verification
+
+Look for tests in: `libs/core/langchain_core/outputs/generation_test.py` or `tests/` directory
+
+---
+
+## Security & Performance Notes
+
+---
+
+*Generated by World's Best Repo Book Generator v1.0.0*

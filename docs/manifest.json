@@ -1,0 +1,45 @@
+{
+  "generator_version": "1.0.0",
+  "generator_name": "World's Best Repo Book Generator",
+  "generation_started": "2025-11-15T00:00:00Z",
+  "generation_completed": "2025-11-15T12:47:44.167427Z",
+  "repo_metadata": {
+    "source": "/home/user/langchain",
+    "repo_fingerprint": "8a3bb73c05b30d7d79ea5fbd399164ae035e5729",
+    "commit_sha": "8a3bb73c05b30d7d79ea5fbd399164ae035e5729",
+    "scan_timestamp": "2025-11-15T12:47:44.167452Z"
+  },
+  "file_statistics": {
+    "total_files_scanned": 2903,
+    "text_files": 2824,
+    "binary_files": 79,
+    "large_files": 0,
+    "error_files": 0,
+    "total_repo_size_bytes": 35505152
+  },
+  "documentation_statistics": {
+    "docs_created": 7349,
+    "file_docs_created": 2824,
+    "file_keywords_created": 2824,
+    "folder_indices_created": 567,
+    "folder_docs_created": 567,
+    "folder_keywords_created": 567,
+    "bytes_written": 43933094,
+    "words_estimated": 1736421,
+    "folders_documented": 567,
+    "unique_keywords": 16308
+  },
+  "progress": {
+    "files_processed": 2824,
+    "files_remaining": 0,
+    "current_phase": "completed"
+  },
+  "key_file_checksums": {
+    "index.md": "df2c46e46d391851cb0797e1a92a69ba3f99246ed1afaddaf50dd1c72855e404",
+    "keywords.md": "61b1b365beaf7a359eea100d999944951a4464c0ef0829f8879de29361c20280",
+    "comprehensive_book.md": "d7374026568cde9786cf92632dca658d962476e396b995026ab6d4d345b9968a",
+    "verification_report.md": "ffffe7ffbba7c666a7e660fcc9ceeb0aaaad8e4b08d4bff20d43643c248e69d5"
+  },
+  "errors": [],
+  "success": true
+}

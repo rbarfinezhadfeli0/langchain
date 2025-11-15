@@ -1,0 +1,159 @@
+# Keywords: libs/partners/anthropic/tests/unit_tests/__snapshots__/test_standard.ambr
+
+## Extracted Keywords and Identifiers
+
+This file contains keywords, classes, functions, and important identifiers found in `libs/partners/anthropic/tests/unit_tests/__snapshots__/test_standard.ambr`.
+
+---
+
+### Identifiers
+
+#### `ChatAnthropic`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `TestAnthropicStandard`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `True`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `anthropic`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `anthropic_api_key`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `anthropic_api_url`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `chat_models`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `claude`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `constructor`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `default_request_timeout`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `dict`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `haiku`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `https`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `kwargs`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `langchain`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `list`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `max_retries`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `max_tokens`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `model`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `name`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `secret`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `serialized`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `serializer`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `stop_sequences`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `stream_usage`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `temperature`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `test_serdes`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `type`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `version`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/anthropic/tests/unit_tests/__snapshots__/test_standard.ambr
+
+
+---
+
+*Generated by World's Best Repo Book Generator v1.0.0*

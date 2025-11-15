@@ -1,0 +1,228 @@
+# Keyword Index: libs/langchain/langchain_classic/document_loaders/blob_loaders
+
+## All Keywords from This Folder
+
+This file contains an alphabetically sorted index of all keywords found in `libs/langchain/langchain_classic/document_loaders/blob_loaders` and its subfolders.
+
+---
+
+
+## _
+
+### `__all__`
+
+Found in: youtube_audio_py_kw.md, file_system_py_kw.md, schema_py_kw.md, __init___py_kw.md
+
+### `__getattr__`
+
+Found in: youtube_audio_py_kw.md, file_system_py_kw.md, schema_py_kw.md, __init___py_kw.md
+
+### `__package__`
+
+Found in: youtube_audio_py_kw.md, file_system_py_kw.md, schema_py_kw.md, __init___py_kw.md
+
+### `_api`
+
+Found in: youtube_audio_py_kw.md, file_system_py_kw.md, schema_py_kw.md, __init___py_kw.md
+
+### `_import_attribute`
+
+Found in: youtube_audio_py_kw.md, file_system_py_kw.md, schema_py_kw.md, __init___py_kw.md
+
+
+## A
+
+### `attributes`
+
+Found in: youtube_audio_py_kw.md, file_system_py_kw.md, schema_py_kw.md, __init___py_kw.md
+
+
+## B
+
+### `Blob`
+
+Found in: schema_py_kw.md, __init___py_kw.md
+
+### `BlobLoader`
+
+Found in: schema_py_kw.md, __init___py_kw.md
+
+
+## C
+
+### `consolidate`
+
+Found in: youtube_audio_py_kw.md, file_system_py_kw.md, schema_py_kw.md, __init___py_kw.md
+
+### `Create`
+
+Found in: youtube_audio_py_kw.md, file_system_py_kw.md, schema_py_kw.md, __init___py_kw.md
+
+### `create_importer`
+
+Found in: youtube_audio_py_kw.md, file_system_py_kw.md, schema_py_kw.md, __init___py_kw.md
+
+
+## D
+
+### `deprecated`
+
+Found in: youtube_audio_py_kw.md, file_system_py_kw.md, schema_py_kw.md, __init___py_kw.md
+
+### `deprecated_lookups`
+
+Found in: youtube_audio_py_kw.md, file_system_py_kw.md, schema_py_kw.md, __init___py_kw.md
+
+### `deprecation`
+
+Found in: youtube_audio_py_kw.md, file_system_py_kw.md, schema_py_kw.md, __init___py_kw.md
+
+### `document_loaders`
+
+Found in: youtube_audio_py_kw.md, file_system_py_kw.md, schema_py_kw.md, __init___py_kw.md
+
+### `dynamically`
+
+Found in: youtube_audio_py_kw.md, file_system_py_kw.md, schema_py_kw.md, __init___py_kw.md
+
+
+## F
+
+### `FileSystemBlobLoader`
+
+Found in: file_system_py_kw.md, __init___py_kw.md
+
+### `from`
+
+Found in: youtube_audio_py_kw.md, file_system_py_kw.md, schema_py_kw.md, __init___py_kw.md
+
+
+## H
+
+### `handling`
+
+Found in: youtube_audio_py_kw.md, file_system_py_kw.md, schema_py_kw.md, __init___py_kw.md
+
+
+## I
+
+### `import`
+
+Found in: youtube_audio_py_kw.md, file_system_py_kw.md, schema_py_kw.md, __init___py_kw.md
+
+### `imports`
+
+Found in: youtube_audio_py_kw.md, file_system_py_kw.md, schema_py_kw.md, __init___py_kw.md
+
+
+## L
+
+### `langchain_classic`
+
+Found in: youtube_audio_py_kw.md, file_system_py_kw.md, schema_py_kw.md, __init___py_kw.md
+
+### `langchain_classic._api.create_importer`
+
+Found in: youtube_audio_py_kw.md, file_system_py_kw.md, schema_py_kw.md, __init___py_kw.md
+
+### `langchain_community`
+
+Found in: youtube_audio_py_kw.md, file_system_py_kw.md, schema_py_kw.md, __init___py_kw.md
+
+### `langchain_community.document_loaders.FileSystemBlobLoader`
+
+Found in: file_system_py_kw.md, __init___py_kw.md
+
+### `langchain_community.document_loaders.YoutubeAudioLoader`
+
+Found in: youtube_audio_py_kw.md, __init___py_kw.md
+
+### `langchain_core`
+
+Found in: schema_py_kw.md, __init___py_kw.md
+
+### `langchain_core.document_loaders.Blob`
+
+Found in: schema_py_kw.md, __init___py_kw.md
+
+### `langchain_core.document_loaders.BlobLoader`
+
+Found in: schema_py_kw.md, __init___py_kw.md
+
+### `logic`
+
+Found in: youtube_audio_py_kw.md, file_system_py_kw.md, schema_py_kw.md, __init___py_kw.md
+
+### `Look`
+
+Found in: youtube_audio_py_kw.md, file_system_py_kw.md, schema_py_kw.md, __init___py_kw.md
+
+### `look`
+
+Found in: youtube_audio_py_kw.md, file_system_py_kw.md, schema_py_kw.md, __init___py_kw.md
+
+
+## N
+
+### `name`
+
+Found in: youtube_audio_py_kw.md, file_system_py_kw.md, schema_py_kw.md, __init___py_kw.md
+
+
+## O
+
+### `optional`
+
+Found in: youtube_audio_py_kw.md, file_system_py_kw.md, schema_py_kw.md, __init___py_kw.md
+
+
+## R
+
+### `raising`
+
+Found in: youtube_audio_py_kw.md, file_system_py_kw.md, schema_py_kw.md, __init___py_kw.md
+
+### `return`
+
+Found in: youtube_audio_py_kw.md, file_system_py_kw.md, schema_py_kw.md, __init___py_kw.md
+
+
+## T
+
+### `typing`
+
+Found in: youtube_audio_py_kw.md, file_system_py_kw.md, schema_py_kw.md, __init___py_kw.md
+
+### `typing.Any`
+
+Found in: youtube_audio_py_kw.md, file_system_py_kw.md, schema_py_kw.md, __init___py_kw.md
+
+### `typing.TYPE_CHECKING`
+
+Found in: youtube_audio_py_kw.md, file_system_py_kw.md, __init___py_kw.md
+
+
+## U
+
+### `Used`
+
+Found in: youtube_audio_py_kw.md, file_system_py_kw.md, schema_py_kw.md, __init___py_kw.md
+
+
+## W
+
+### `warnings`
+
+Found in: youtube_audio_py_kw.md, file_system_py_kw.md, schema_py_kw.md, __init___py_kw.md
+
+
+## Y
+
+### `YoutubeAudioLoader`
+
+Found in: youtube_audio_py_kw.md, __init___py_kw.md
+
+
+---
+
+*Generated by World's Best Repo Book Generator v1.0.0*

@@ -1,0 +1,264 @@
+# Keywords: libs/README.md
+
+## Extracted Keywords and Identifiers
+
+This file contains keywords, classes, functions, and important identifiers found in `libs/README.md`.
+
+---
+
+### Identifiers
+
+#### `Anthropic`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `Certain`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `Core`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `DeepSeek`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `Each`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `Google`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `IMPORTANT`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `Integrations`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `LangChain`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `Many`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `Most`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `Ollama`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `OpenAI`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `Packages`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `README`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `Standardized`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `Text`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `These`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `This`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `View`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `about`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `abstractions`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `anthropic`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `been`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `below`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `classic`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `collaboration`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `contains`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `core`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `deepseek`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `dependency`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `details`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `directly`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `directory`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `docs`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `documentation`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `file`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `from`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `full`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `github`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `google`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `have`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `https`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `improved`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `include`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `includes`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `integration`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `integrations`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `langchain`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+#### `langchain_v1`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/README.md
+
+
+---
+
+*Generated by World's Best Repo Book Generator v1.0.0*

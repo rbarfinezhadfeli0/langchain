@@ -1,0 +1,184 @@
+# Documentation: libs/langchain/langchain_classic/memory/combined.py
+
+## File Metadata
+- **Path**: `libs/langchain/langchain_classic/memory/combined.py`
+- **Type**: .py
+- **Size**: 2966 bytes (2.90 KB)
+- **Lines**: 86
+- **Last Modified**: 1763196664.0
+
+---
+
+## Original Source
+
+```py
+import warnings
+from typing import Any
+
+from pydantic import field_validator
+
+from langchain_classic.base_memory import BaseMemory
+from langchain_classic.memory.chat_memory import BaseChatMemory
+
+
+class CombinedMemory(BaseMemory):
+    """Combining multiple memories' data together."""
+
+    memories: list[BaseMemory]
+    """For tracking all the memories that should be accessed."""
+
+    @field_validator("memories")
+    @classmethod
+    def _check_repeated_memory_variable(
+        cls,
+        value: list[BaseMemory],
+    ) -> list[BaseMemory]:
+        all_variables: set[str] = set()
+        for val in value:
+            overlap = all_variables.intersection(val.memory_variables)
+            if overlap:
+                msg = (
+                    f"The same variables {overlap} are found in multiple"
+                    "memory object, which is not allowed by CombinedMemory."
+                )
+                raise ValueError(msg)
+            all_variables |= set(val.memory_variables)
+
+        return value
+
+    @field_validator("memories")
+    @classmethod
+    def check_input_key(cls, value: list[BaseMemory]) -> list[BaseMemory]:
+        """Check that if memories are of type BaseChatMemory that input keys exist."""
+        for val in value:
+            if isinstance(val, BaseChatMemory) and val.input_key is None:
+                warnings.warn(
+                    "When using CombinedMemory, "
+                    "input keys should be so the input is known. "
+                    f" Was not set on {val}",
+                    stacklevel=5,
+                )
+        return value
+
+    @property
+    def memory_variables(self) -> list[str]:
+        """All the memory variables that this instance provides."""
+        """Collected from the all the linked memories."""
+
+        memory_variables = []
+
+        for memory in self.memories:
+            memory_variables.extend(memory.memory_variables)
+
+        return memory_variables
+
+    def load_memory_variables(self, inputs: dict[str, Any]) -> dict[str, str]:
+        """Load all vars from sub-memories."""
+        memory_data: dict[str, Any] = {}
+
+        # Collect vars from all sub-memories
+        for memory in self.memories:
+            data = memory.load_memory_variables(inputs)
+            for key, value in data.items():
+                if key in memory_data:
+                    msg = f"The variable {key} is repeated in the CombinedMemory."
+                    raise ValueError(msg)
+                memory_data[key] = value
+
+        return memory_data
+
+    def save_context(self, inputs: dict[str, Any], outputs: dict[str, str]) -> None:
+        """Save context from this session for every memory."""
+        # Save context for all sub-memories
+        for memory in self.memories:
+            memory.save_context(inputs, outputs)
+
+    def clear(self) -> None:
+        """Clear context from this session for every memory."""
+        for memory in self.memories:
+            memory.clear()
+
+```
+
+---
+
+## High-Level Overview
+
+**Module Description:**
+Combining multiple memories' data together.
+
+**Summary:**
+- **Imports**: 5 modules/functions imported
+- **Classes**: 1 class definitions
+- **Functions**: 6 function definitions
+
+---
+
+## Detailed Walkthrough
+
+### Classes
+
+#### `CombinedMemory` (line 10)
+
+Combining multiple memories' data together.
+
+**Methods**: `_check_repeated_memory_variable`, `check_input_key`, `memory_variables`, `load_memory_variables`, `save_context`, `clear`
+
+### Functions
+
+#### `_check_repeated_memory_variable(cls, value)` (line 18)
+
+#### `check_input_key(cls, value)` (line 37)
+
+Check that if memories are of type BaseChatMemory that input keys exist.
+
+#### `memory_variables(self)` (line 50)
+
+All the memory variables that this instance provides.
+
+#### `load_memory_variables(self, inputs)` (line 61)
+
+Load all vars from sub-memories.
+
+#### `save_context(self, inputs, outputs)` (line 76)
+
+Save context from this session for every memory.
+
+#### `clear(self)` (line 82)
+
+Clear context from this session for every memory.
+
+### Dependencies
+
+**Imported modules:**
+- `langchain_classic.base_memory.BaseMemory`
+- `langchain_classic.memory.chat_memory.BaseChatMemory`
+- `pydantic.field_validator`
+- `typing.Any`
+- `warnings`
+
+---
+
+## Usage & Examples
+
+Import and use this module in your Python code.
+
+---
+
+## Related Files
+
+<!-- Links to related files will be added during index generation -->
+
+---
+
+## Testing & Verification
+
+Look for tests in: `libs/langchain/langchain_classic/memory/combined_test.py` or `tests/` directory
+
+---
+
+## Security & Performance Notes
+
+---
+
+*Generated by World's Best Repo Book Generator v1.0.0*

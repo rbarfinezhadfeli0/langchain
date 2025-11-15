@@ -1,0 +1,260 @@
+# Keyword Index: libs/langchain/langchain_classic/agents/agent_toolkits/powerbi
+
+## All Keywords from This Folder
+
+This file contains an alphabetically sorted index of all keywords found in `libs/langchain/langchain_classic/agents/agent_toolkits/powerbi` and its subfolders.
+
+---
+
+
+## _
+
+### `__all__`
+
+Found in: prompt_py_kw.md, toolkit_py_kw.md, base_py_kw.md, chat_base_py_kw.md
+
+### `__getattr__`
+
+Found in: prompt_py_kw.md, toolkit_py_kw.md, base_py_kw.md, chat_base_py_kw.md
+
+### `__package__`
+
+Found in: prompt_py_kw.md, toolkit_py_kw.md, base_py_kw.md, chat_base_py_kw.md
+
+### `_api`
+
+Found in: prompt_py_kw.md, toolkit_py_kw.md, base_py_kw.md, chat_base_py_kw.md
+
+### `_import_attribute`
+
+Found in: prompt_py_kw.md, toolkit_py_kw.md, base_py_kw.md, chat_base_py_kw.md
+
+
+## A
+
+### `agent`
+
+Found in: __init___py_kw.md
+
+### `agent_toolkits`
+
+Found in: prompt_py_kw.md, toolkit_py_kw.md, base_py_kw.md, chat_base_py_kw.md
+
+### `attributes`
+
+Found in: prompt_py_kw.md, toolkit_py_kw.md, base_py_kw.md, chat_base_py_kw.md
+
+
+## B
+
+### `base`
+
+Found in: base_py_kw.md
+
+
+## C
+
+### `chat_base`
+
+Found in: chat_base_py_kw.md
+
+### `consolidate`
+
+Found in: prompt_py_kw.md, toolkit_py_kw.md, base_py_kw.md, chat_base_py_kw.md
+
+### `Create`
+
+Found in: prompt_py_kw.md, toolkit_py_kw.md, base_py_kw.md, chat_base_py_kw.md
+
+### `create_importer`
+
+Found in: prompt_py_kw.md, toolkit_py_kw.md, base_py_kw.md, chat_base_py_kw.md
+
+### `create_pbi_agent`
+
+Found in: base_py_kw.md
+
+### `create_pbi_chat_agent`
+
+Found in: chat_base_py_kw.md
+
+
+## D
+
+### `deprecated`
+
+Found in: prompt_py_kw.md, toolkit_py_kw.md, base_py_kw.md, chat_base_py_kw.md
+
+### `deprecated_lookups`
+
+Found in: prompt_py_kw.md, toolkit_py_kw.md, base_py_kw.md, chat_base_py_kw.md
+
+### `deprecation`
+
+Found in: prompt_py_kw.md, toolkit_py_kw.md, base_py_kw.md, chat_base_py_kw.md
+
+### `dynamically`
+
+Found in: prompt_py_kw.md, toolkit_py_kw.md, base_py_kw.md, chat_base_py_kw.md
+
+
+## F
+
+### `from`
+
+Found in: prompt_py_kw.md, toolkit_py_kw.md, base_py_kw.md, chat_base_py_kw.md
+
+
+## H
+
+### `handling`
+
+Found in: prompt_py_kw.md, toolkit_py_kw.md, base_py_kw.md, chat_base_py_kw.md
+
+
+## I
+
+### `import`
+
+Found in: prompt_py_kw.md, toolkit_py_kw.md, base_py_kw.md, chat_base_py_kw.md
+
+### `imports`
+
+Found in: prompt_py_kw.md, toolkit_py_kw.md, base_py_kw.md, chat_base_py_kw.md
+
+
+## L
+
+### `langchain_classic`
+
+Found in: prompt_py_kw.md, toolkit_py_kw.md, base_py_kw.md, chat_base_py_kw.md
+
+### `langchain_classic._api.create_importer`
+
+Found in: prompt_py_kw.md, toolkit_py_kw.md, base_py_kw.md, chat_base_py_kw.md
+
+### `langchain_community`
+
+Found in: prompt_py_kw.md, toolkit_py_kw.md, base_py_kw.md, chat_base_py_kw.md
+
+### `langchain_community.agent_toolkits.powerbi.base.create_pbi_agent`
+
+Found in: base_py_kw.md
+
+### `langchain_community.agent_toolkits.powerbi.chat_base.create_pbi_chat_agent`
+
+Found in: chat_base_py_kw.md
+
+### `langchain_community.agent_toolkits.powerbi.prompt.POWERBI_CHAT_PREFIX`
+
+Found in: prompt_py_kw.md
+
+### `langchain_community.agent_toolkits.powerbi.prompt.POWERBI_CHAT_SUFFIX`
+
+Found in: prompt_py_kw.md
+
+### `langchain_community.agent_toolkits.powerbi.prompt.POWERBI_PREFIX`
+
+Found in: prompt_py_kw.md
+
+### `langchain_community.agent_toolkits.powerbi.prompt.POWERBI_SUFFIX`
+
+Found in: prompt_py_kw.md
+
+### `langchain_community.agent_toolkits.powerbi.toolkit.PowerBIToolkit`
+
+Found in: toolkit_py_kw.md
+
+### `logic`
+
+Found in: prompt_py_kw.md, toolkit_py_kw.md, base_py_kw.md, chat_base_py_kw.md
+
+### `Look`
+
+Found in: prompt_py_kw.md, toolkit_py_kw.md, base_py_kw.md, chat_base_py_kw.md
+
+### `look`
+
+Found in: prompt_py_kw.md, toolkit_py_kw.md, base_py_kw.md, chat_base_py_kw.md
+
+
+## N
+
+### `name`
+
+Found in: prompt_py_kw.md, toolkit_py_kw.md, base_py_kw.md, chat_base_py_kw.md
+
+
+## O
+
+### `optional`
+
+Found in: prompt_py_kw.md, toolkit_py_kw.md, base_py_kw.md, chat_base_py_kw.md
+
+
+## P
+
+### `Power`
+
+Found in: __init___py_kw.md
+
+### `powerbi`
+
+Found in: prompt_py_kw.md, toolkit_py_kw.md, base_py_kw.md, chat_base_py_kw.md
+
+### `PowerBIToolkit`
+
+Found in: toolkit_py_kw.md
+
+### `prompt`
+
+Found in: prompt_py_kw.md
+
+
+## R
+
+### `raising`
+
+Found in: prompt_py_kw.md, toolkit_py_kw.md, base_py_kw.md, chat_base_py_kw.md
+
+### `return`
+
+Found in: prompt_py_kw.md, toolkit_py_kw.md, base_py_kw.md, chat_base_py_kw.md
+
+
+## T
+
+### `toolkit`
+
+Found in: toolkit_py_kw.md
+
+### `typing`
+
+Found in: prompt_py_kw.md, toolkit_py_kw.md, base_py_kw.md, chat_base_py_kw.md
+
+### `typing.Any`
+
+Found in: prompt_py_kw.md, toolkit_py_kw.md, base_py_kw.md, chat_base_py_kw.md
+
+### `typing.TYPE_CHECKING`
+
+Found in: prompt_py_kw.md, toolkit_py_kw.md, base_py_kw.md, chat_base_py_kw.md
+
+
+## U
+
+### `Used`
+
+Found in: prompt_py_kw.md, toolkit_py_kw.md, base_py_kw.md, chat_base_py_kw.md
+
+
+## W
+
+### `warnings`
+
+Found in: prompt_py_kw.md, toolkit_py_kw.md, base_py_kw.md, chat_base_py_kw.md
+
+
+---
+
+*Generated by World's Best Repo Book Generator v1.0.0*

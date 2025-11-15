@@ -1,0 +1,159 @@
+# Keywords: libs/partners/mistralai/tests/unit_tests/__snapshots__/test_standard.ambr
+
+## Extracted Keywords and Identifiers
+
+This file contains keywords, classes, functions, and important identifiers found in `libs/partners/mistralai/tests/unit_tests/__snapshots__/test_standard.ambr`.
+
+---
+
+### Identifiers
+
+#### `ChatMistralAI`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/mistralai/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `TestMistralStandard`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/mistralai/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `chat_models`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/mistralai/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `constructor`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/mistralai/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `dict`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/mistralai/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `endpoint`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/mistralai/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `kwargs`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/mistralai/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `langchain`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/mistralai/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `list`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/mistralai/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `max_concurrent_requests`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/mistralai/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `max_retries`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/mistralai/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `max_tokens`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/mistralai/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `mistral`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/mistralai/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `mistral_api_key`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/mistralai/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `mistralai`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/mistralai/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `model`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/mistralai/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `model_kwargs`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/mistralai/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `name`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/mistralai/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `secret`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/mistralai/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `serialized`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/mistralai/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `serializer`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/mistralai/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `small`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/mistralai/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `stop`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/mistralai/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `temperature`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/mistralai/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `test_serdes`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/mistralai/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `timeout`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/mistralai/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `top_p`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/mistralai/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `type`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/mistralai/tests/unit_tests/__snapshots__/test_standard.ambr
+
+#### `version`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/partners/mistralai/tests/unit_tests/__snapshots__/test_standard.ambr
+
+
+---
+
+*Generated by World's Best Repo Book Generator v1.0.0*

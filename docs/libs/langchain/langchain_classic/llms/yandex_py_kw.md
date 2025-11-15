@@ -1,0 +1,196 @@
+# Keywords: libs/langchain/langchain_classic/llms/yandex.py
+
+## Extracted Keywords and Identifiers
+
+This file contains keywords, classes, functions, and important identifiers found in `libs/langchain/langchain_classic/llms/yandex.py`.
+
+---
+
+### Functions
+
+#### `__getattr__`
+
+- **Type**: function
+- **Description**: Look up attributes dynamically.
+- **Line**: 16
+- **Reference**: [libs/langchain/langchain_classic/llms/yandex.py:16](../libs/langchain/langchain_classic/llms/yandex_docs.md)
+- **Arguments**: `name`
+
+### Imports
+
+#### `langchain_classic._api.create_importer`
+
+- **Type**: import
+- **Description**: Imported module or function: langchain_classic._api.create_importer
+
+#### `langchain_community.llms.YandexGPT`
+
+- **Type**: import
+- **Description**: Imported module or function: langchain_community.llms.YandexGPT
+
+#### `typing.Any`
+
+- **Type**: import
+- **Description**: Imported module or function: typing.Any
+
+#### `typing.TYPE_CHECKING`
+
+- **Type**: import
+- **Description**: Imported module or function: typing.TYPE_CHECKING
+
+### Identifiers
+
+#### `Create`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/yandex.py
+
+#### `Look`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/yandex.py
+
+#### `Used`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/yandex.py
+
+#### `YandexGPT`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/yandex.py
+
+#### `__all__`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/yandex.py
+
+#### `__package__`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/yandex.py
+
+#### `_api`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/yandex.py
+
+#### `_import_attribute`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/yandex.py
+
+#### `attributes`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/yandex.py
+
+#### `consolidate`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/yandex.py
+
+#### `create_importer`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/yandex.py
+
+#### `deprecated`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/yandex.py
+
+#### `deprecated_lookups`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/yandex.py
+
+#### `deprecation`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/yandex.py
+
+#### `dynamically`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/yandex.py
+
+#### `from`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/yandex.py
+
+#### `handling`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/yandex.py
+
+#### `import`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/yandex.py
+
+#### `imports`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/yandex.py
+
+#### `langchain_classic`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/yandex.py
+
+#### `langchain_community`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/yandex.py
+
+#### `llms`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/yandex.py
+
+#### `logic`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/yandex.py
+
+#### `look`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/yandex.py
+
+#### `name`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/yandex.py
+
+#### `optional`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/yandex.py
+
+#### `raising`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/yandex.py
+
+#### `return`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/yandex.py
+
+#### `typing`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/yandex.py
+
+#### `warnings`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/yandex.py
+
+
+---
+
+*Generated by World's Best Repo Book Generator v1.0.0*

@@ -1,0 +1,196 @@
+# Keywords: libs/langchain/langchain_classic/llms/petals.py
+
+## Extracted Keywords and Identifiers
+
+This file contains keywords, classes, functions, and important identifiers found in `libs/langchain/langchain_classic/llms/petals.py`.
+
+---
+
+### Functions
+
+#### `__getattr__`
+
+- **Type**: function
+- **Description**: Look up attributes dynamically.
+- **Line**: 16
+- **Reference**: [libs/langchain/langchain_classic/llms/petals.py:16](../libs/langchain/langchain_classic/llms/petals_docs.md)
+- **Arguments**: `name`
+
+### Imports
+
+#### `langchain_classic._api.create_importer`
+
+- **Type**: import
+- **Description**: Imported module or function: langchain_classic._api.create_importer
+
+#### `langchain_community.llms.Petals`
+
+- **Type**: import
+- **Description**: Imported module or function: langchain_community.llms.Petals
+
+#### `typing.Any`
+
+- **Type**: import
+- **Description**: Imported module or function: typing.Any
+
+#### `typing.TYPE_CHECKING`
+
+- **Type**: import
+- **Description**: Imported module or function: typing.TYPE_CHECKING
+
+### Identifiers
+
+#### `Create`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/petals.py
+
+#### `Look`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/petals.py
+
+#### `Petals`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/petals.py
+
+#### `Used`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/petals.py
+
+#### `__all__`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/petals.py
+
+#### `__package__`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/petals.py
+
+#### `_api`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/petals.py
+
+#### `_import_attribute`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/petals.py
+
+#### `attributes`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/petals.py
+
+#### `consolidate`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/petals.py
+
+#### `create_importer`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/petals.py
+
+#### `deprecated`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/petals.py
+
+#### `deprecated_lookups`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/petals.py
+
+#### `deprecation`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/petals.py
+
+#### `dynamically`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/petals.py
+
+#### `from`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/petals.py
+
+#### `handling`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/petals.py
+
+#### `import`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/petals.py
+
+#### `imports`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/petals.py
+
+#### `langchain_classic`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/petals.py
+
+#### `langchain_community`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/petals.py
+
+#### `llms`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/petals.py
+
+#### `logic`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/petals.py
+
+#### `look`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/petals.py
+
+#### `name`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/petals.py
+
+#### `optional`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/petals.py
+
+#### `raising`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/petals.py
+
+#### `return`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/petals.py
+
+#### `typing`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/petals.py
+
+#### `warnings`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/petals.py
+
+
+---
+
+*Generated by World's Best Repo Book Generator v1.0.0*

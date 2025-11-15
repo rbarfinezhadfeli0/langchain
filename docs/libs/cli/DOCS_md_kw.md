@@ -1,0 +1,264 @@
+# Keywords: libs/cli/DOCS.md
+
+## Extracted Keywords and Identifiers
+
+This file contains keywords, classes, functions, and important identifiers found in `libs/cli/DOCS.md`.
+
+---
+
+### Identifiers
+
+#### `ARGS`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `Adds`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `Arguments`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `COMMAND`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `Commands`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `Create`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `Creates`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `DEPENDENCIES`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `Develop`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `INTEGER`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `Install`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `LangChain`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `LangServe`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `Manage`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `NAME`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `OPTIONS`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `Options`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `PATH`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `Packages`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `Print`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `Removes`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `Show`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `Start`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `Starts`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `TEXT`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `Usage`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `application`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `apps`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `branch`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `console`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `create`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `current`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `default`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `demo`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `dependency`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `directory`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `efriis`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `exit`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `extraction`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `folder`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `from`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `functions`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `github`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `help`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `host`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `install`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `installable`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `instead`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `langchain`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+#### `message`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/cli/DOCS.md
+
+
+---
+
+*Generated by World's Best Repo Book Generator v1.0.0*

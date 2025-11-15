@@ -1,0 +1,184 @@
+# Keywords: libs/langchain/langchain_classic/llms/grammars/json.gbnf
+
+## Extracted Keywords and Identifiers
+
+This file contains keywords, classes, functions, and important identifiers found in `libs/langchain/langchain_classic/llms/grammars/json.gbnf`.
+
+---
+
+### Identifiers
+
+#### `Grammar`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/grammars/json.gbnf
+
+#### `JSON`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/grammars/json.gbnf
+
+#### `Only`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/grammars/json.gbnf
+
+#### `Optional`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/grammars/json.gbnf
+
+#### `after`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/grammars/json.gbnf
+
+#### `allowed`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/grammars/json.gbnf
+
+#### `applied`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/grammars/json.gbnf
+
+#### `array`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/grammars/json.gbnf
+
+#### `bfnrt`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/grammars/json.gbnf
+
+#### `boolean`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/grammars/json.gbnf
+
+#### `chars`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/grammars/json.gbnf
+
+#### `convention`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/grammars/json.gbnf
+
+#### `currently`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/grammars/json.gbnf
+
+#### `doesn`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/grammars/json.gbnf
+
+#### `escapes`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/grammars/json.gbnf
+
+#### `false`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/grammars/json.gbnf
+
+#### `full`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/grammars/json.gbnf
+
+#### `grammar`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/grammars/json.gbnf
+
+#### `integers`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/grammars/json.gbnf
+
+#### `literal`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/grammars/json.gbnf
+
+#### `null`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/grammars/json.gbnf
+
+#### `number`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/grammars/json.gbnf
+
+#### `object`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/grammars/json.gbnf
+
+#### `plain`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/grammars/json.gbnf
+
+#### `root`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/grammars/json.gbnf
+
+#### `space`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/grammars/json.gbnf
+
+#### `string`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/grammars/json.gbnf
+
+#### `subset`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/grammars/json.gbnf
+
+#### `support`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/grammars/json.gbnf
+
+#### `syntax`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/grammars/json.gbnf
+
+#### `this`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/grammars/json.gbnf
+
+#### `true`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/grammars/json.gbnf
+
+#### `value`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/grammars/json.gbnf
+
+#### `when`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/grammars/json.gbnf
+
+
+---
+
+*Generated by World's Best Repo Book Generator v1.0.0*

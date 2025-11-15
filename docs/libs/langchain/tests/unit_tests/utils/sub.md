@@ -1,0 +1,369 @@
+# Keyword Index: libs/langchain/tests/unit_tests/utils
+
+## All Keywords from This Folder
+
+This file contains an alphabetically sorted index of all keywords found in `libs/langchain/tests/unit_tests/utils` and its subfolders.
+
+---
+
+
+## _
+
+### `__all__`
+
+Found in: test_imports_py_kw.md
+
+
+## A
+
+### `actual`
+
+Found in: test_openai_functions_py_kw.md
+
+### `assert`
+
+Found in: test_openai_functions_py_kw.md, test_iter_py_kw.md, test_imports_py_kw.md
+
+
+## B
+
+### `BaseModel`
+
+Found in: test_openai_functions_py_kw.md
+
+### `batch_iterate`
+
+Found in: test_iter_py_kw.md
+
+### `batching`
+
+Found in: test_iter_py_kw.md
+
+
+## C
+
+### `check_package_version`
+
+Found in: test_imports_py_kw.md
+
+### `class`
+
+Found in: test_openai_functions_py_kw.md
+
+### `comma_list`
+
+Found in: test_imports_py_kw.md
+
+### `convert_to_openai_function`
+
+Found in: test_openai_functions_py_kw.md
+
+### `convert_to_secret_str`
+
+Found in: test_imports_py_kw.md
+
+### `cosine_similarity`
+
+Found in: test_imports_py_kw.md
+
+### `cosine_similarity_top_k`
+
+Found in: test_imports_py_kw.md
+
+
+## D
+
+### `Data`
+
+Found in: test_openai_functions_py_kw.md
+
+### `data`
+
+Found in: test_openai_functions_py_kw.md
+
+### `days`
+
+Found in: test_openai_functions_py_kw.md
+
+### `default`
+
+Found in: test_openai_functions_py_kw.md
+
+### `description`
+
+Found in: test_openai_functions_py_kw.md
+
+
+## E
+
+### `expected`
+
+Found in: test_openai_functions_py_kw.md
+
+### `expected_output`
+
+Found in: test_iter_py_kw.md
+
+
+## F
+
+### `Field`
+
+Found in: test_openai_functions_py_kw.md
+
+### `forecast`
+
+Found in: test_openai_functions_py_kw.md
+
+### `formatter`
+
+Found in: test_imports_py_kw.md
+
+### `from`
+
+Found in: test_openai_functions_py_kw.md, test_iter_py_kw.md, test_imports_py_kw.md
+
+### `function`
+
+Found in: test_iter_py_kw.md
+
+### `function_calling`
+
+Found in: test_openai_functions_py_kw.md
+
+
+## G
+
+### `get_bolded_text`
+
+Found in: test_imports_py_kw.md
+
+### `get_color_mapping`
+
+Found in: test_imports_py_kw.md
+
+### `get_colored_text`
+
+Found in: test_imports_py_kw.md
+
+### `get_from_dict_or_env`
+
+Found in: test_imports_py_kw.md
+
+### `get_from_env`
+
+Found in: test_imports_py_kw.md
+
+### `get_pydantic_field_names`
+
+Found in: test_imports_py_kw.md
+
+### `guard_import`
+
+Found in: test_imports_py_kw.md
+
+
+## I
+
+### `import`
+
+Found in: test_openai_functions_py_kw.md, test_iter_py_kw.md, test_imports_py_kw.md
+
+### `input_iterable`
+
+Found in: test_iter_py_kw.md
+
+### `input_size`
+
+Found in: test_iter_py_kw.md
+
+### `integer`
+
+Found in: test_openai_functions_py_kw.md
+
+### `iter`
+
+Found in: test_iter_py_kw.md
+
+
+## L
+
+### `langchain_classic`
+
+Found in: test_imports_py_kw.md
+
+### `langchain_classic.utils`
+
+Found in: test_imports_py_kw.md
+
+### `langchain_core`
+
+Found in: test_openai_functions_py_kw.md, test_iter_py_kw.md
+
+### `langchain_core.utils.function_calling.convert_to_openai_function`
+
+Found in: test_openai_functions_py_kw.md
+
+### `langchain_core.utils.iter.batch_iterate`
+
+Found in: test_iter_py_kw.md
+
+### `list`
+
+Found in: test_iter_py_kw.md
+
+
+## M
+
+### `mark`
+
+Found in: test_iter_py_kw.md
+
+### `mock_now`
+
+Found in: test_imports_py_kw.md
+
+### `Model`
+
+Found in: test_openai_functions_py_kw.md
+
+### `model`
+
+Found in: test_openai_functions_py_kw.md
+
+
+## N
+
+### `name`
+
+Found in: test_openai_functions_py_kw.md
+
+### `None`
+
+Found in: test_openai_functions_py_kw.md, test_iter_py_kw.md, test_imports_py_kw.md
+
+### `Number`
+
+Found in: test_openai_functions_py_kw.md
+
+
+## O
+
+### `object`
+
+Found in: test_openai_functions_py_kw.md
+
+
+## P
+
+### `parameters`
+
+Found in: test_openai_functions_py_kw.md
+
+### `parametrize`
+
+Found in: test_iter_py_kw.md
+
+### `print_text`
+
+Found in: test_imports_py_kw.md
+
+### `properties`
+
+Found in: test_openai_functions_py_kw.md
+
+### `pydantic`
+
+Found in: test_openai_functions_py_kw.md
+
+### `pydantic.BaseModel`
+
+Found in: test_openai_functions_py_kw.md
+
+### `pydantic.Field`
+
+Found in: test_openai_functions_py_kw.md
+
+### `pytest`
+
+Found in: test_iter_py_kw.md
+
+
+## R
+
+### `raise_for_status_with_text`
+
+Found in: test_imports_py_kw.md
+
+### `required`
+
+Found in: test_openai_functions_py_kw.md
+
+### `return`
+
+Found in: test_openai_functions_py_kw.md
+
+
+## S
+
+### `StrictFormatter`
+
+Found in: test_imports_py_kw.md
+
+### `string`
+
+Found in: test_openai_functions_py_kw.md
+
+### `stringify_dict`
+
+Found in: test_imports_py_kw.md
+
+### `stringify_value`
+
+Found in: test_imports_py_kw.md
+
+
+## T
+
+### `Test`
+
+Found in: test_iter_py_kw.md
+
+### `test_all_imports`
+
+Found in: test_imports_py_kw.md
+
+### `test_batch_iterate`
+
+Found in: test_iter_py_kw.md
+
+### `test_convert_pydantic_to_openai_function`
+
+Found in: test_openai_functions_py_kw.md
+
+### `test_convert_pydantic_to_openai_function_nested`
+
+Found in: test_openai_functions_py_kw.md
+
+### `type`
+
+Found in: test_openai_functions_py_kw.md
+
+
+## U
+
+### `utils`
+
+Found in: test_openai_functions_py_kw.md, test_iter_py_kw.md, test_imports_py_kw.md
+
+
+## X
+
+### `xor_args`
+
+Found in: test_imports_py_kw.md
+
+
+---
+
+*Generated by World's Best Repo Book Generator v1.0.0*

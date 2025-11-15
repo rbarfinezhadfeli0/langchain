@@ -1,0 +1,169 @@
+# Keywords: libs/langchain/tests/unit_tests/retrievers/test_multi_query.py
+
+## Extracted Keywords and Identifiers
+
+This file contains keywords, classes, functions, and important identifiers found in `libs/langchain/tests/unit_tests/retrievers/test_multi_query.py`.
+
+---
+
+### Functions
+
+#### `test__unique_documents`
+
+- **Type**: function
+- **Description**: Function: test__unique_documents
+- **Line**: 40
+- **Reference**: [libs/langchain/tests/unit_tests/retrievers/test_multi_query.py:40](../libs/langchain/tests/unit_tests/retrievers/test_multi_query_docs.md)
+- **Arguments**: `documents`, `expected`
+
+#### `test_line_list_output_parser`
+
+- **Type**: function
+- **Description**: Function: test_line_list_output_parser
+- **Line**: 52
+- **Reference**: [libs/langchain/tests/unit_tests/retrievers/test_multi_query.py:52](../libs/langchain/tests/unit_tests/retrievers/test_multi_query_docs.md)
+- **Arguments**: `text`, `expected`
+
+### Imports
+
+#### `langchain_classic.retrievers.multi_query.LineListOutputParser`
+
+- **Type**: import
+- **Description**: Imported module or function: langchain_classic.retrievers.multi_query.LineListOutputParser
+
+#### `langchain_classic.retrievers.multi_query._unique_documents`
+
+- **Type**: import
+- **Description**: Imported module or function: langchain_classic.retrievers.multi_query._unique_documents
+
+#### `langchain_core.documents.Document`
+
+- **Type**: import
+- **Description**: Imported module or function: langchain_core.documents.Document
+
+#### `pytest`
+
+- **Type**: import
+- **Description**: Imported module or function: pytest
+
+### Identifiers
+
+#### `Document`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/tests/unit_tests/retrievers/test_multi_query.py
+
+#### `LineListOutputParser`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/tests/unit_tests/retrievers/test_multi_query.py
+
+#### `None`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/tests/unit_tests/retrievers/test_multi_query.py
+
+#### `_unique_documents`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/tests/unit_tests/retrievers/test_multi_query.py
+
+#### `assert`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/tests/unit_tests/retrievers/test_multi_query.py
+
+#### `documents`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/tests/unit_tests/retrievers/test_multi_query.py
+
+#### `expected`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/tests/unit_tests/retrievers/test_multi_query.py
+
+#### `from`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/tests/unit_tests/retrievers/test_multi_query.py
+
+#### `import`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/tests/unit_tests/retrievers/test_multi_query.py
+
+#### `langchain_classic`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/tests/unit_tests/retrievers/test_multi_query.py
+
+#### `langchain_core`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/tests/unit_tests/retrievers/test_multi_query.py
+
+#### `list`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/tests/unit_tests/retrievers/test_multi_query.py
+
+#### `mark`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/tests/unit_tests/retrievers/test_multi_query.py
+
+#### `metadata`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/tests/unit_tests/retrievers/test_multi_query.py
+
+#### `multi_query`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/tests/unit_tests/retrievers/test_multi_query.py
+
+#### `nbar`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/tests/unit_tests/retrievers/test_multi_query.py
+
+#### `nbaz`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/tests/unit_tests/retrievers/test_multi_query.py
+
+#### `page_content`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/tests/unit_tests/retrievers/test_multi_query.py
+
+#### `parametrize`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/tests/unit_tests/retrievers/test_multi_query.py
+
+#### `parse`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/tests/unit_tests/retrievers/test_multi_query.py
+
+#### `parser`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/tests/unit_tests/retrievers/test_multi_query.py
+
+#### `retrievers`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/tests/unit_tests/retrievers/test_multi_query.py
+
+#### `text`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/tests/unit_tests/retrievers/test_multi_query.py
+
+
+---
+
+*Generated by World's Best Repo Book Generator v1.0.0*

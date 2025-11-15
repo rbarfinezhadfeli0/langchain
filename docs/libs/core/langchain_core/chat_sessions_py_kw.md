@@ -1,0 +1,208 @@
+# Keywords: libs/core/langchain_core/chat_sessions.py
+
+## Extracted Keywords and Identifiers
+
+This file contains keywords, classes, functions, and important identifiers found in `libs/core/langchain_core/chat_sessions.py`.
+
+---
+
+### Classs
+
+#### `ChatSession`
+
+- **Type**: class
+- **Description**: Chat Session.
+
+Chat Session represents a single conversation, channel, or other group of messages.
+- **Line**: 9
+- **Reference**: [libs/core/langchain_core/chat_sessions.py:9](../libs/core/langchain_core/chat_sessions_docs.md)
+- **Methods**: 
+
+### Imports
+
+#### `collections.abc.Sequence`
+
+- **Type**: import
+- **Description**: Imported module or function: collections.abc.Sequence
+
+#### `langchain_core.messages.BaseMessage`
+
+- **Type**: import
+- **Description**: Imported module or function: langchain_core.messages.BaseMessage
+
+#### `typing.TypedDict`
+
+- **Type**: import
+- **Description**: Imported module or function: typing.TypedDict
+
+### Identifiers
+
+#### `BaseMessage`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/core/langchain_core/chat_sessions.py
+
+#### `Chat`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/core/langchain_core/chat_sessions.py
+
+#### `False`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/core/langchain_core/chat_sessions.py
+
+#### `LangChain`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/core/langchain_core/chat_sessions.py
+
+#### `Sequence`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/core/langchain_core/chat_sessions.py
+
+#### `Session`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/core/langchain_core/chat_sessions.py
+
+#### `Sessions`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/core/langchain_core/chat_sessions.py
+
+#### `TypedDict`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/core/langchain_core/chat_sessions.py
+
+#### `calling`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/core/langchain_core/chat_sessions.py
+
+#### `calls`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/core/langchain_core/chat_sessions.py
+
+#### `channel`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/core/langchain_core/chat_sessions.py
+
+#### `chat`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/core/langchain_core/chat_sessions.py
+
+#### `class`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/core/langchain_core/chat_sessions.py
+
+#### `collection`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/core/langchain_core/chat_sessions.py
+
+#### `collections`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/core/langchain_core/chat_sessions.py
+
+#### `conversation`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/core/langchain_core/chat_sessions.py
+
+#### `dict`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/core/langchain_core/chat_sessions.py
+
+#### `from`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/core/langchain_core/chat_sessions.py
+
+#### `function`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/core/langchain_core/chat_sessions.py
+
+#### `functions`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/core/langchain_core/chat_sessions.py
+
+#### `group`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/core/langchain_core/chat_sessions.py
+
+#### `import`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/core/langchain_core/chat_sessions.py
+
+#### `langchain_core`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/core/langchain_core/chat_sessions.py
+
+#### `loaded`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/core/langchain_core/chat_sessions.py
+
+#### `messages`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/core/langchain_core/chat_sessions.py
+
+#### `other`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/core/langchain_core/chat_sessions.py
+
+#### `represents`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/core/langchain_core/chat_sessions.py
+
+#### `sequence`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/core/langchain_core/chat_sessions.py
+
+#### `single`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/core/langchain_core/chat_sessions.py
+
+#### `source`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/core/langchain_core/chat_sessions.py
+
+#### `specs`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/core/langchain_core/chat_sessions.py
+
+#### `total`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/core/langchain_core/chat_sessions.py
+
+#### `typing`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/core/langchain_core/chat_sessions.py
+
+
+---
+
+*Generated by World's Best Repo Book Generator v1.0.0*

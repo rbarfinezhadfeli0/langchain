@@ -1,0 +1,196 @@
+# Keywords: libs/langchain/langchain_classic/llms/rwkv.py
+
+## Extracted Keywords and Identifiers
+
+This file contains keywords, classes, functions, and important identifiers found in `libs/langchain/langchain_classic/llms/rwkv.py`.
+
+---
+
+### Functions
+
+#### `__getattr__`
+
+- **Type**: function
+- **Description**: Look up attributes dynamically.
+- **Line**: 16
+- **Reference**: [libs/langchain/langchain_classic/llms/rwkv.py:16](../libs/langchain/langchain_classic/llms/rwkv_docs.md)
+- **Arguments**: `name`
+
+### Imports
+
+#### `langchain_classic._api.create_importer`
+
+- **Type**: import
+- **Description**: Imported module or function: langchain_classic._api.create_importer
+
+#### `langchain_community.llms.RWKV`
+
+- **Type**: import
+- **Description**: Imported module or function: langchain_community.llms.RWKV
+
+#### `typing.Any`
+
+- **Type**: import
+- **Description**: Imported module or function: typing.Any
+
+#### `typing.TYPE_CHECKING`
+
+- **Type**: import
+- **Description**: Imported module or function: typing.TYPE_CHECKING
+
+### Identifiers
+
+#### `Create`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/rwkv.py
+
+#### `Look`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/rwkv.py
+
+#### `RWKV`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/rwkv.py
+
+#### `Used`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/rwkv.py
+
+#### `__all__`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/rwkv.py
+
+#### `__package__`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/rwkv.py
+
+#### `_api`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/rwkv.py
+
+#### `_import_attribute`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/rwkv.py
+
+#### `attributes`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/rwkv.py
+
+#### `consolidate`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/rwkv.py
+
+#### `create_importer`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/rwkv.py
+
+#### `deprecated`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/rwkv.py
+
+#### `deprecated_lookups`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/rwkv.py
+
+#### `deprecation`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/rwkv.py
+
+#### `dynamically`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/rwkv.py
+
+#### `from`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/rwkv.py
+
+#### `handling`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/rwkv.py
+
+#### `import`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/rwkv.py
+
+#### `imports`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/rwkv.py
+
+#### `langchain_classic`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/rwkv.py
+
+#### `langchain_community`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/rwkv.py
+
+#### `llms`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/rwkv.py
+
+#### `logic`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/rwkv.py
+
+#### `look`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/rwkv.py
+
+#### `name`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/rwkv.py
+
+#### `optional`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/rwkv.py
+
+#### `raising`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/rwkv.py
+
+#### `return`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/rwkv.py
+
+#### `typing`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/rwkv.py
+
+#### `warnings`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/llms/rwkv.py
+
+
+---
+
+*Generated by World's Best Repo Book Generator v1.0.0*

@@ -1,0 +1,380 @@
+# Keyword Index: libs/partners/chroma/langchain_chroma
+
+## All Keywords from This Folder
+
+This file contains an alphabetically sorted index of all keywords found in `libs/partners/chroma/langchain_chroma` and its subfolders.
+
+---
+
+
+## _
+
+### `__all__`
+
+Found in: __init___py_kw.md
+
+### `__ensure_collection`
+
+Found in: vectorstores_py_kw.md
+
+### `__future__.annotations`
+
+Found in: vectorstores_py_kw.md
+
+### `__init__`
+
+Found in: vectorstores_py_kw.md
+
+### `__query_collection`
+
+Found in: vectorstores_py_kw.md
+
+### `_collection`
+
+Found in: vectorstores_py_kw.md
+
+### `_results_to_docs`
+
+Found in: vectorstores_py_kw.md
+
+### `_results_to_docs_and_scores`
+
+Found in: vectorstores_py_kw.md
+
+### `_results_to_docs_and_vectors`
+
+Found in: vectorstores_py_kw.md
+
+### `_select_relevance_score_fn`
+
+Found in: vectorstores_py_kw.md
+
+
+## A
+
+### `A002`
+
+Found in: vectorstores_py_kw.md
+
+### `Access`
+
+Found in: vectorstores_py_kw.md
+
+### `add_images`
+
+Found in: vectorstores_py_kw.md
+
+### `add_texts`
+
+Found in: vectorstores_py_kw.md
+
+### `Added`
+
+Found in: vectorstores_py_kw.md
+
+### `Additional`
+
+Found in: vectorstores_py_kw.md
+
+### `Args`
+
+Found in: vectorstores_py_kw.md
+
+### `Assuming`
+
+Found in: vectorstores_py_kw.md
+
+### `Async`
+
+Found in: vectorstores_py_kw.md
+
+### `Available`
+
+Found in: vectorstores_py_kw.md
+
+
+## B
+
+### `base64`
+
+Found in: vectorstores_py_kw.md
+
+
+## C
+
+### `Calculate`
+
+Found in: vectorstores_py_kw.md
+
+### `Callable`
+
+Found in: vectorstores_py_kw.md
+
+### `Chroma`
+
+Found in: vectorstores_py_kw.md, __init___py_kw.md
+
+### `chromadb`
+
+Found in: vectorstores_py_kw.md
+
+### `ChromaDB`
+
+Found in: vectorstores_py_kw.md
+
+### `chromadb.api.CreateCollectionConfiguration`
+
+Found in: vectorstores_py_kw.md
+
+### `chromadb.api.types.Where`
+
+Found in: vectorstores_py_kw.md
+
+### `chromadb.api.types.WhereDocument`
+
+Found in: vectorstores_py_kw.md
+
+### `chromadb.config`
+
+Found in: vectorstores_py_kw.md
+
+### `chromadb.Settings`
+
+Found in: vectorstores_py_kw.md
+
+### `chromadb.utils.batch_utils.create_batches`
+
+Found in: vectorstores_py_kw.md
+
+### `Client`
+
+Found in: vectorstores_py_kw.md
+
+### `ClientAPI`
+
+Found in: vectorstores_py_kw.md
+
+### `Cloud`
+
+Found in: vectorstores_py_kw.md
+
+### `CloudClient`
+
+Found in: vectorstores_py_kw.md
+
+### `Collection`
+
+Found in: vectorstores_py_kw.md
+
+### `collections.abc.Callable`
+
+Found in: vectorstores_py_kw.md
+
+### `collections.abc.Iterable`
+
+Found in: vectorstores_py_kw.md
+
+### `collections.abc.Sequence`
+
+Found in: vectorstores_py_kw.md
+
+### `Connection`
+
+Found in: vectorstores_py_kw.md
+
+### `Consider`
+
+Found in: vectorstores_py_kw.md
+
+### `Convert`
+
+Found in: vectorstores_py_kw.md
+
+### `Create`
+
+Found in: vectorstores_py_kw.md
+
+### `CreateCollectionConfiguration`
+
+Found in: vectorstores_py_kw.md
+
+
+## D
+
+### `Database`
+
+Found in: vectorstores_py_kw.md
+
+### `database`
+
+Found in: __init___py_kw.md
+
+### `Default`
+
+Found in: vectorstores_py_kw.md
+
+### `Defaults`
+
+Found in: vectorstores_py_kw.md
+
+### `Delete`
+
+Found in: vectorstores_py_kw.md
+
+### `Directory`
+
+Found in: vectorstores_py_kw.md
+
+### `Distance`
+
+Found in: vectorstores_py_kw.md
+
+### `Document`
+
+Found in: vectorstores_py_kw.md
+
+### `Documentation`
+
+Found in: vectorstores_py_kw.md
+
+### `Documents`
+
+Found in: vectorstores_py_kw.md
+
+
+## E
+
+### `E501`
+
+Found in: vectorstores_py_kw.md
+
+### `Each`
+
+Found in: vectorstores_py_kw.md
+
+### `Embedding`
+
+Found in: vectorstores_py_kw.md
+
+### `Embeddings`
+
+Found in: vectorstores_py_kw.md
+
+### `Ensure`
+
+Found in: vectorstores_py_kw.md
+
+### `Euclidean`
+
+Found in: vectorstores_py_kw.md
+
+### `Example`
+
+Found in: vectorstores_py_kw.md
+
+### `Expected`
+
+Found in: vectorstores_py_kw.md
+
+
+## F
+
+### `False`
+
+Found in: vectorstores_py_kw.md
+
+### `FBT001`
+
+Found in: vectorstores_py_kw.md
+
+### `FBT002`
+
+Found in: vectorstores_py_kw.md
+
+### `Fewer`
+
+Found in: vectorstores_py_kw.md
+
+### `File`
+
+Found in: vectorstores_py_kw.md
+
+### `Filter`
+
+Found in: vectorstores_py_kw.md
+
+### `Fork`
+
+Found in: vectorstores_py_kw.md
+
+### `from`
+
+Found in: __init___py_kw.md
+
+### `Function`
+
+Found in: vectorstores_py_kw.md
+
+
+## G
+
+### `Gets`
+
+Found in: vectorstores_py_kw.md
+
+
+## H
+
+### `Hostname`
+
+Found in: vectorstores_py_kw.md
+
+### `HTTP`
+
+Found in: vectorstores_py_kw.md
+
+### `HttpClient`
+
+Found in: vectorstores_py_kw.md
+
+
+## I
+
+### `import`
+
+Found in: __init___py_kw.md
+
+### `integration`
+
+Found in: __init___py_kw.md
+
+
+## L
+
+### `LangChain`
+
+Found in: __init___py_kw.md
+
+### `langchain_chroma`
+
+Found in: __init___py_kw.md
+
+### `langchain_chroma.vectorstores.Chroma`
+
+Found in: __init___py_kw.md
+
+
+## V
+
+### `vector`
+
+Found in: __init___py_kw.md
+
+### `vectorstores`
+
+Found in: __init___py_kw.md
+
+
+---
+
+*Generated by World's Best Repo Book Generator v1.0.0*

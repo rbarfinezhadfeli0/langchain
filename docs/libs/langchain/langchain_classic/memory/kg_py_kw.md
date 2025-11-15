@@ -1,0 +1,196 @@
+# Keywords: libs/langchain/langchain_classic/memory/kg.py
+
+## Extracted Keywords and Identifiers
+
+This file contains keywords, classes, functions, and important identifiers found in `libs/langchain/langchain_classic/memory/kg.py`.
+
+---
+
+### Functions
+
+#### `__getattr__`
+
+- **Type**: function
+- **Description**: Look up attributes dynamically.
+- **Line**: 16
+- **Reference**: [libs/langchain/langchain_classic/memory/kg.py:16](../libs/langchain/langchain_classic/memory/kg_docs.md)
+- **Arguments**: `name`
+
+### Imports
+
+#### `langchain_classic._api.create_importer`
+
+- **Type**: import
+- **Description**: Imported module or function: langchain_classic._api.create_importer
+
+#### `langchain_community.memory.kg.ConversationKGMemory`
+
+- **Type**: import
+- **Description**: Imported module or function: langchain_community.memory.kg.ConversationKGMemory
+
+#### `typing.Any`
+
+- **Type**: import
+- **Description**: Imported module or function: typing.Any
+
+#### `typing.TYPE_CHECKING`
+
+- **Type**: import
+- **Description**: Imported module or function: typing.TYPE_CHECKING
+
+### Identifiers
+
+#### `ConversationKGMemory`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/memory/kg.py
+
+#### `Create`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/memory/kg.py
+
+#### `Look`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/memory/kg.py
+
+#### `Used`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/memory/kg.py
+
+#### `__all__`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/memory/kg.py
+
+#### `__package__`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/memory/kg.py
+
+#### `_api`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/memory/kg.py
+
+#### `_import_attribute`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/memory/kg.py
+
+#### `attributes`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/memory/kg.py
+
+#### `consolidate`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/memory/kg.py
+
+#### `create_importer`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/memory/kg.py
+
+#### `deprecated`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/memory/kg.py
+
+#### `deprecated_lookups`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/memory/kg.py
+
+#### `deprecation`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/memory/kg.py
+
+#### `dynamically`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/memory/kg.py
+
+#### `from`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/memory/kg.py
+
+#### `handling`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/memory/kg.py
+
+#### `import`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/memory/kg.py
+
+#### `imports`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/memory/kg.py
+
+#### `langchain_classic`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/memory/kg.py
+
+#### `langchain_community`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/memory/kg.py
+
+#### `logic`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/memory/kg.py
+
+#### `look`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/memory/kg.py
+
+#### `memory`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/memory/kg.py
+
+#### `name`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/memory/kg.py
+
+#### `optional`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/memory/kg.py
+
+#### `raising`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/memory/kg.py
+
+#### `return`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/memory/kg.py
+
+#### `typing`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/memory/kg.py
+
+#### `warnings`
+
+- **Type**: identifier
+- **Description**: Identifier found in libs/langchain/langchain_classic/memory/kg.py
+
+
+---
+
+*Generated by World's Best Repo Book Generator v1.0.0*

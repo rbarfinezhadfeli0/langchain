@@ -1,0 +1,339 @@
+# Keyword Index: libs/langchain/tests/integration_tests/evaluation/embedding_distance
+
+## All Keywords from This Folder
+
+This file contains an alphabetically sorted index of all keywords found in `libs/langchain/tests/integration_tests/evaluation/embedding_distance` and its subfolders.
+
+---
+
+
+## _
+
+### `_compute_score`
+
+Found in: test_embedding_py_kw.md
+
+
+## A
+
+### `array`
+
+Found in: test_embedding_py_kw.md
+
+### `assert`
+
+Found in: test_embedding_py_kw.md
+
+
+## C
+
+### `CHEBYSHEV`
+
+Found in: test_embedding_py_kw.md
+
+### `chebyshev`
+
+Found in: test_embedding_py_kw.md
+
+### `cityblock`
+
+Found in: test_embedding_py_kw.md
+
+### `COSINE`
+
+Found in: test_embedding_py_kw.md
+
+### `cosine`
+
+Found in: test_embedding_py_kw.md
+
+### `Create`
+
+Found in: test_embedding_py_kw.md
+
+
+## D
+
+### `distance`
+
+Found in: test_embedding_py_kw.md
+
+### `distance_metric`
+
+Found in: test_embedding_py_kw.md
+
+
+## E
+
+### `embedding`
+
+Found in: test_embedding_py_kw.md
+
+### `embedding_distance`
+
+Found in: test_embedding_py_kw.md
+
+### `embedding_distance_eval_chain`
+
+Found in: test_embedding_py_kw.md
+
+### `EmbeddingDistance`
+
+Found in: test_embedding_py_kw.md
+
+### `EmbeddingDistanceEvalChain`
+
+Found in: test_embedding_py_kw.md
+
+### `EUCLIDEAN`
+
+Found in: test_embedding_py_kw.md
+
+### `euclidean`
+
+Found in: test_embedding_py_kw.md
+
+### `evaluate_string_pairs`
+
+Found in: test_embedding_py_kw.md
+
+### `evaluate_strings`
+
+Found in: test_embedding_py_kw.md
+
+### `evaluation`
+
+Found in: test_embedding_py_kw.md
+
+### `expected`
+
+Found in: test_embedding_py_kw.md
+
+
+## F
+
+### `fixture`
+
+Found in: test_embedding_py_kw.md
+
+### `from`
+
+Found in: test_embedding_py_kw.md
+
+
+## H
+
+### `HAMMING`
+
+Found in: test_embedding_py_kw.md
+
+### `hamming`
+
+Found in: test_embedding_py_kw.md
+
+### `Hello`
+
+Found in: test_embedding_py_kw.md
+
+
+## I
+
+### `import`
+
+Found in: test_embedding_py_kw.md
+
+### `isclose`
+
+Found in: test_embedding_py_kw.md
+
+
+## L
+
+### `langchain_classic`
+
+Found in: test_embedding_py_kw.md
+
+### `langchain_classic.evaluation.embedding_distance.EmbeddingDistance`
+
+Found in: test_embedding_py_kw.md
+
+### `langchain_classic.evaluation.embedding_distance.EmbeddingDistanceEvalChain`
+
+Found in: test_embedding_py_kw.md
+
+### `langchain_classic.evaluation.embedding_distance.PairwiseEmbeddingDistanceEvalChain`
+
+Found in: test_embedding_py_kw.md
+
+### `linalg`
+
+Found in: test_embedding_py_kw.md
+
+
+## M
+
+### `MANHATTAN`
+
+Found in: test_embedding_py_kw.md
+
+### `manhattan`
+
+Found in: test_embedding_py_kw.md
+
+### `mark`
+
+Found in: test_embedding_py_kw.md
+
+
+## N
+
+### `ndarray`
+
+Found in: test_embedding_py_kw.md
+
+### `None`
+
+Found in: test_embedding_py_kw.md
+
+### `norm`
+
+Found in: test_embedding_py_kw.md
+
+### `numpy`
+
+Found in: test_embedding_py_kw.md
+
+
+## O
+
+### `openai`
+
+Found in: test_embedding_py_kw.md
+
+
+## P
+
+### `pairwise_embedding_distance_eval_chain`
+
+Found in: test_embedding_py_kw.md
+
+### `PairwiseEmbeddingDistanceEvalChain`
+
+Found in: test_embedding_py_kw.md
+
+### `prediction`
+
+Found in: test_embedding_py_kw.md
+
+### `prediction_b`
+
+Found in: test_embedding_py_kw.md
+
+### `pytest`
+
+Found in: test_embedding_py_kw.md
+
+
+## R
+
+### `random`
+
+Found in: test_embedding_py_kw.md
+
+### `reference`
+
+Found in: test_embedding_py_kw.md
+
+### `requires`
+
+Found in: test_embedding_py_kw.md
+
+### `result`
+
+Found in: test_embedding_py_kw.md
+
+### `return`
+
+Found in: test_embedding_py_kw.md
+
+
+## S
+
+### `scipy`
+
+Found in: test_embedding_py_kw.md
+
+### `scipy.spatial.distance.chebyshev`
+
+Found in: test_embedding_py_kw.md
+
+### `scipy.spatial.distance.cityblock`
+
+Found in: test_embedding_py_kw.md
+
+### `scipy.spatial.distance.euclidean`
+
+Found in: test_embedding_py_kw.md
+
+### `scipy.spatial.distance.hamming`
+
+Found in: test_embedding_py_kw.md
+
+### `score`
+
+Found in: test_embedding_py_kw.md
+
+### `similarity`
+
+Found in: test_embedding_py_kw.md
+
+### `single`
+
+Found in: test_embedding_py_kw.md
+
+
+## T
+
+### `Test`
+
+Found in: test_embedding_py_kw.md
+
+### `test_embedding_distance_eval_chain`
+
+Found in: test_embedding_py_kw.md
+
+### `test_pairwise_embedding_distance_eval_chain_chebyshev_distance`
+
+Found in: test_embedding_py_kw.md
+
+### `test_pairwise_embedding_distance_eval_chain_cosine_similarity`
+
+Found in: test_embedding_py_kw.md
+
+### `test_pairwise_embedding_distance_eval_chain_embedding_distance`
+
+Found in: test_embedding_py_kw.md
+
+### `test_pairwise_embedding_distance_eval_chain_euclidean_distance`
+
+Found in: test_embedding_py_kw.md
+
+### `test_pairwise_embedding_distance_eval_chain_hamming_distance`
+
+Found in: test_embedding_py_kw.md
+
+### `test_pairwise_embedding_distance_eval_chain_manhattan_distance`
+
+Found in: test_embedding_py_kw.md
+
+
+## V
+
+### `vectors`
+
+Found in: test_embedding_py_kw.md
+
+
+---
+
+*Generated by World's Best Repo Book Generator v1.0.0*

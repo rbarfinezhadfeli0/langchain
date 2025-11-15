@@ -1,0 +1,230 @@
+# Documentation: libs/langchain/langchain_classic/callbacks/__init__.py
+
+## File Metadata
+- **Path**: `libs/langchain/langchain_classic/callbacks/__init__.py`
+- **Type**: .py
+- **Size**: 5819 bytes (5.68 KB)
+- **Lines**: 131
+- **Last Modified**: 1763196664.0
+
+---
+
+## Original Source
+
+```py
+"""**Callback handlers** allow listening to events in LangChain."""
+
+from typing import TYPE_CHECKING, Any
+
+from langchain_core.callbacks import (
+    FileCallbackHandler,
+    StdOutCallbackHandler,
+    StreamingStdOutCallbackHandler,
+)
+from langchain_core.tracers.context import (
+    collect_runs,
+    tracing_v2_enabled,
+)
+from langchain_core.tracers.langchain import LangChainTracer
+
+from langchain_classic._api import create_importer
+from langchain_classic.callbacks.streaming_aiter import AsyncIteratorCallbackHandler
+from langchain_classic.callbacks.streaming_stdout_final_only import (
+    FinalStreamingStdOutCallbackHandler,
+)
+
+if TYPE_CHECKING:
+    from langchain_community.callbacks.aim_callback import AimCallbackHandler
+    from langchain_community.callbacks.argilla_callback import ArgillaCallbackHandler
+    from langchain_community.callbacks.arize_callback import ArizeCallbackHandler
+    from langchain_community.callbacks.arthur_callback import ArthurCallbackHandler
+    from langchain_community.callbacks.clearml_callback import ClearMLCallbackHandler
+    from langchain_community.callbacks.comet_ml_callback import CometCallbackHandler
+    from langchain_community.callbacks.context_callback import ContextCallbackHandler
+    from langchain_community.callbacks.flyte_callback import FlyteCallbackHandler
+    from langchain_community.callbacks.human import HumanApprovalCallbackHandler
+    from langchain_community.callbacks.infino_callback import InfinoCallbackHandler
+    from langchain_community.callbacks.labelstudio_callback import (
+        LabelStudioCallbackHandler,
+    )
+    from langchain_community.callbacks.llmonitor_callback import (
+        LLMonitorCallbackHandler,
+    )
+    from langchain_community.callbacks.manager import (
+        get_openai_callback,
+        wandb_tracing_enabled,
+    )
+    from langchain_community.callbacks.mlflow_callback import MlflowCallbackHandler
+    from langchain_community.callbacks.openai_info import OpenAICallbackHandler
+    from langchain_community.callbacks.promptlayer_callback import (
+        PromptLayerCallbackHandler,
+    )
+    from langchain_community.callbacks.sagemaker_callback import (
+        SageMakerCallbackHandler,
+    )
+    from langchain_community.callbacks.streamlit import StreamlitCallbackHandler
+    from langchain_community.callbacks.streamlit.streamlit_callback_handler import (
+        LLMThoughtLabeler,
+    )
+    from langchain_community.callbacks.trubrics_callback import TrubricsCallbackHandler
+    from langchain_community.callbacks.wandb_callback import WandbCallbackHandler
+    from langchain_community.callbacks.whylabs_callback import WhyLabsCallbackHandler
+
+# Create a way to dynamically look up deprecated imports.
+# Used to consolidate logic for raising deprecation warnings and
+# handling optional imports.
+DEPRECATED_LOOKUP = {
+    "AimCallbackHandler": "langchain_community.callbacks.aim_callback",
+    "ArgillaCallbackHandler": "langchain_community.callbacks.argilla_callback",
+    "ArizeCallbackHandler": "langchain_community.callbacks.arize_callback",
+    "PromptLayerCallbackHandler": "langchain_community.callbacks.promptlayer_callback",
+    "ArthurCallbackHandler": "langchain_community.callbacks.arthur_callback",
+    "ClearMLCallbackHandler": "langchain_community.callbacks.clearml_callback",
+    "CometCallbackHandler": "langchain_community.callbacks.comet_ml_callback",
+    "ContextCallbackHandler": "langchain_community.callbacks.context_callback",
+    "HumanApprovalCallbackHandler": "langchain_community.callbacks.human",
+    "InfinoCallbackHandler": "langchain_community.callbacks.infino_callback",
+    "MlflowCallbackHandler": "langchain_community.callbacks.mlflow_callback",
+    "LLMonitorCallbackHandler": "langchain_community.callbacks.llmonitor_callback",
+    "OpenAICallbackHandler": "langchain_community.callbacks.openai_info",
+    "LLMThoughtLabeler": (
+        "langchain_community.callbacks.streamlit.streamlit_callback_handler"
+    ),
+    "StreamlitCallbackHandler": "langchain_community.callbacks.streamlit",
+    "WandbCallbackHandler": "langchain_community.callbacks.wandb_callback",
+    "WhyLabsCallbackHandler": "langchain_community.callbacks.whylabs_callback",
+    "get_openai_callback": "langchain_community.callbacks.manager",
+    "wandb_tracing_enabled": "langchain_community.callbacks.manager",
+    "FlyteCallbackHandler": "langchain_community.callbacks.flyte_callback",
+    "SageMakerCallbackHandler": "langchain_community.callbacks.sagemaker_callback",
+    "LabelStudioCallbackHandler": "langchain_community.callbacks.labelstudio_callback",
+    "TrubricsCallbackHandler": "langchain_community.callbacks.trubrics_callback",
+}
+
+_import_attribute = create_importer(__file__, deprecated_lookups=DEPRECATED_LOOKUP)
+
+
+def __getattr__(name: str) -> Any:
+    """Look up attributes dynamically."""
+    return _import_attribute(name)
+
+
+__all__ = [
+    "AimCallbackHandler",
+    "ArgillaCallbackHandler",
+    "ArizeCallbackHandler",
+    "ArthurCallbackHandler",
+    "AsyncIteratorCallbackHandler",
+    "ClearMLCallbackHandler",
+    "CometCallbackHandler",
+    "ContextCallbackHandler",
+    "FileCallbackHandler",
+    "FinalStreamingStdOutCallbackHandler",
+    "FlyteCallbackHandler",
+    "HumanApprovalCallbackHandler",
+    "InfinoCallbackHandler",
+    "LLMThoughtLabeler",
+    "LLMonitorCallbackHandler",
+    "LabelStudioCallbackHandler",
+    "LangChainTracer",
+    "MlflowCallbackHandler",
+    "OpenAICallbackHandler",
+    "PromptLayerCallbackHandler",
+    "SageMakerCallbackHandler",
+    "StdOutCallbackHandler",
+    "StreamingStdOutCallbackHandler",
+    "StreamlitCallbackHandler",
+    "TrubricsCallbackHandler",
+    "WandbCallbackHandler",
+    "WhyLabsCallbackHandler",
+    "collect_runs",
+    "get_openai_callback",
+    "tracing_v2_enabled",
+    "wandb_tracing_enabled",
+]
+
+```
+
+---
+
+## High-Level Overview
+
+**Module Description:**
+**Callback handlers** allow listening to events in LangChain.
+
+**Summary:**
+- **Imports**: 34 modules/functions imported
+- **Classes**: 0 class definitions
+- **Functions**: 1 function definitions
+
+---
+
+## Detailed Walkthrough
+
+### Functions
+
+#### `__getattr__(name)` (line 93)
+
+Look up attributes dynamically.
+
+### Dependencies
+
+**Imported modules:**
+- `langchain_classic._api.create_importer`
+- `langchain_classic.callbacks.streaming_aiter.AsyncIteratorCallbackHandler`
+- `langchain_classic.callbacks.streaming_stdout_final_only.FinalStreamingStdOutCallbackHandler`
+- `langchain_community.callbacks.aim_callback.AimCallbackHandler`
+- `langchain_community.callbacks.argilla_callback.ArgillaCallbackHandler`
+- `langchain_community.callbacks.arize_callback.ArizeCallbackHandler`
+- `langchain_community.callbacks.arthur_callback.ArthurCallbackHandler`
+- `langchain_community.callbacks.clearml_callback.ClearMLCallbackHandler`
+- `langchain_community.callbacks.comet_ml_callback.CometCallbackHandler`
+- `langchain_community.callbacks.context_callback.ContextCallbackHandler`
+- `langchain_community.callbacks.flyte_callback.FlyteCallbackHandler`
+- `langchain_community.callbacks.human.HumanApprovalCallbackHandler`
+- `langchain_community.callbacks.infino_callback.InfinoCallbackHandler`
+- `langchain_community.callbacks.labelstudio_callback.LabelStudioCallbackHandler`
+- `langchain_community.callbacks.llmonitor_callback.LLMonitorCallbackHandler`
+- `langchain_community.callbacks.manager.get_openai_callback`
+- `langchain_community.callbacks.manager.wandb_tracing_enabled`
+- `langchain_community.callbacks.mlflow_callback.MlflowCallbackHandler`
+- `langchain_community.callbacks.openai_info.OpenAICallbackHandler`
+- `langchain_community.callbacks.promptlayer_callback.PromptLayerCallbackHandler`
+- `langchain_community.callbacks.sagemaker_callback.SageMakerCallbackHandler`
+- `langchain_community.callbacks.streamlit.StreamlitCallbackHandler`
+- `langchain_community.callbacks.streamlit.streamlit_callback_handler.LLMThoughtLabeler`
+- `langchain_community.callbacks.trubrics_callback.TrubricsCallbackHandler`
+- `langchain_community.callbacks.wandb_callback.WandbCallbackHandler`
+- `langchain_community.callbacks.whylabs_callback.WhyLabsCallbackHandler`
+- `langchain_core.callbacks.FileCallbackHandler`
+- `langchain_core.callbacks.StdOutCallbackHandler`
+- `langchain_core.callbacks.StreamingStdOutCallbackHandler`
+- `langchain_core.tracers.context.collect_runs`
+
+---
+
+## Usage & Examples
+
+Import and use this module in your Python code.
+
+---
+
+## Related Files
+
+<!-- Links to related files will be added during index generation -->
+
+---
+
+## Testing & Verification
+
+Look for tests in: `libs/langchain/langchain_classic/callbacks/__init___test.py` or `tests/` directory
+
+---
+
+## Security & Performance Notes
+
+⚠️ **Warning**: May contain deprecated code or APIs
+
+---
+
+*Generated by World's Best Repo Book Generator v1.0.0*

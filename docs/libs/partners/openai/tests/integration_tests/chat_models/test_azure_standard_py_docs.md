@@ -1,0 +1,202 @@
+# Documentation: libs/partners/openai/tests/integration_tests/chat_models/test_azure_standard.py
+
+## File Metadata
+- **Path**: `libs/partners/openai/tests/integration_tests/chat_models/test_azure_standard.py`
+- **Type**: .py
+- **Size**: 2462 bytes (2.40 KB)
+- **Lines**: 90
+- **Last Modified**: 1763196665.0
+
+---
+
+## Original Source
+
+```py
+"""Standard LangChain interface tests"""
+
+import os
+
+import pytest
+from langchain_core.language_models import BaseChatModel
+from langchain_tests.integration_tests import ChatModelIntegrationTests
+
+from langchain_openai import AzureChatOpenAI
+
+OPENAI_API_VERSION = os.environ.get("AZURE_OPENAI_API_VERSION", "")
+OPENAI_API_BASE = os.environ.get("AZURE_OPENAI_API_BASE", "")
+
+
+class TestAzureOpenAIStandard(ChatModelIntegrationTests):
+    @property
+    def chat_model_class(self) -> type[BaseChatModel]:
+        return AzureChatOpenAI
+
+    @property
+    def chat_model_params(self) -> dict:
+        return {
+            "deployment_name": os.environ["AZURE_OPENAI_CHAT_DEPLOYMENT_NAME"],
+            "openai_api_version": OPENAI_API_VERSION,
+            "azure_endpoint": OPENAI_API_BASE,
+        }
+
+    @property
+    def supports_image_inputs(self) -> bool:
+        return True
+
+    @property
+    def supports_image_urls(self) -> bool:
+        return True
+
+    @property
+    def supports_json_mode(self) -> bool:
+        return True
+
+
+class TestAzureOpenAIResponses(ChatModelIntegrationTests):
+    @property
+    def chat_model_class(self) -> type[BaseChatModel]:
+        return AzureChatOpenAI
+
+    @property
+    def chat_model_params(self) -> dict:
+        return {
+            "deployment_name": os.environ["AZURE_OPENAI_CHAT_DEPLOYMENT_NAME"],
+            "openai_api_version": OPENAI_API_VERSION,
+            "azure_endpoint": OPENAI_API_BASE,
+            "use_responses_api": True,
+        }
+
+    @property
+    def supports_image_inputs(self) -> bool:
+        return True
+
+    @property
+    def supports_image_urls(self) -> bool:
+        return True
+
+    @property
+    def supports_json_mode(self) -> bool:
+        return True
+
+    @pytest.mark.xfail(reason="Unsupported.")
+    def test_stop_sequence(self, model: BaseChatModel) -> None:
+        super().test_stop_sequence(model)
+
+
+class TestAzureOpenAIStandardLegacy(ChatModelIntegrationTests):
+    """Test a legacy model."""
+
+    @property
+    def chat_model_class(self) -> type[BaseChatModel]:
+        return AzureChatOpenAI
+
+    @property
+    def chat_model_params(self) -> dict:
+        return {
+            "deployment_name": os.environ["AZURE_OPENAI_LEGACY_CHAT_DEPLOYMENT_NAME"],
+            "openai_api_version": OPENAI_API_VERSION,
+            "azure_endpoint": OPENAI_API_BASE,
+        }
+
+    @property
+    def structured_output_kwargs(self) -> dict:
+        return {"method": "function_calling"}
+
+```
+
+---
+
+## High-Level Overview
+
+**Module Description:**
+Standard LangChain interface tests
+
+**Summary:**
+- **Imports**: 5 modules/functions imported
+- **Classes**: 3 class definitions
+- **Functions**: 14 function definitions
+
+---
+
+## Detailed Walkthrough
+
+### Classes
+
+#### `TestAzureOpenAIStandard` (line 15)
+
+**Methods**: `chat_model_class`, `chat_model_params`, `supports_image_inputs`, `supports_image_urls`, `supports_json_mode`
+
+#### `TestAzureOpenAIResponses` (line 41)
+
+**Methods**: `chat_model_class`, `chat_model_params`, `supports_image_inputs`, `supports_image_urls`, `supports_json_mode`, `test_stop_sequence`
+
+#### `TestAzureOpenAIStandardLegacy` (line 72)
+
+Test a legacy model.
+
+**Methods**: `chat_model_class`, `chat_model_params`, `structured_output_kwargs`
+
+### Functions
+
+#### `chat_model_class(self)` (line 17)
+
+#### `chat_model_params(self)` (line 21)
+
+#### `supports_image_inputs(self)` (line 29)
+
+#### `supports_image_urls(self)` (line 33)
+
+#### `supports_json_mode(self)` (line 37)
+
+#### `chat_model_class(self)` (line 43)
+
+#### `chat_model_params(self)` (line 47)
+
+#### `supports_image_inputs(self)` (line 56)
+
+#### `supports_image_urls(self)` (line 60)
+
+#### `supports_json_mode(self)` (line 64)
+
+#### `test_stop_sequence(self, model)` (line 68)
+
+#### `chat_model_class(self)` (line 76)
+
+#### `chat_model_params(self)` (line 80)
+
+#### `structured_output_kwargs(self)` (line 88)
+
+### Dependencies
+
+**Imported modules:**
+- `langchain_core.language_models.BaseChatModel`
+- `langchain_openai.AzureChatOpenAI`
+- `langchain_tests.integration_tests.ChatModelIntegrationTests`
+- `os`
+- `pytest`
+
+---
+
+## Usage & Examples
+
+Import and use this module in your Python code.
+
+---
+
+## Related Files
+
+<!-- Links to related files will be added during index generation -->
+
+---
+
+## Testing & Verification
+
+This is a test file. Run using: `pytest libs/partners/openai/tests/integration_tests/chat_models/test_azure_standard.py`
+
+---
+
+## Security & Performance Notes
+
+---
+
+*Generated by World's Best Repo Book Generator v1.0.0*

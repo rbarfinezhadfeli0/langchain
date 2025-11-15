@@ -1,0 +1,182 @@
+# Documentation: libs/partners/groq/tests/integration_tests/test_standard.py
+
+## File Metadata
+- **Path**: `libs/partners/groq/tests/integration_tests/test_standard.py`
+- **Type**: .py
+- **Size**: 2822 bytes (2.76 KB)
+- **Lines**: 80
+- **Last Modified**: 1763196665.0
+
+---
+
+## Original Source
+
+```py
+"""Standard LangChain interface tests."""
+
+from typing import Literal
+
+import pytest
+from langchain_core.language_models import BaseChatModel
+from langchain_core.rate_limiters import InMemoryRateLimiter
+from langchain_core.tools import BaseTool
+from langchain_tests.integration_tests import (
+    ChatModelIntegrationTests,
+)
+
+from langchain_groq import ChatGroq
+
+rate_limiter = InMemoryRateLimiter(requests_per_second=0.2)
+
+
+class TestGroq(ChatModelIntegrationTests):
+    @property
+    def chat_model_class(self) -> type[BaseChatModel]:
+        return ChatGroq
+
+    @property
+    def chat_model_params(self) -> dict:
+        return {"model": "llama-3.3-70b-versatile", "rate_limiter": rate_limiter}
+
+    @pytest.mark.xfail(reason="Not yet implemented.")
+    def test_tool_message_histories_list_content(
+        self, model: BaseChatModel, my_adder_tool: BaseTool
+    ) -> None:
+        super().test_tool_message_histories_list_content(model, my_adder_tool)
+
+    @pytest.mark.xfail(
+        reason="Groq models have inconsistent tool calling performance. See: "
+        "https://github.com/langchain-ai/langchain/discussions/19990"
+    )
+    def test_bind_runnables_as_tools(self, model: BaseChatModel) -> None:
+        super().test_bind_runnables_as_tools(model)
+
+    @pytest.mark.xfail(reason="Retry flaky tool calling behavior")
+    @pytest.mark.retry(count=3, delay=1)
+    def test_tool_calling(self, model: BaseChatModel) -> None:
+        super().test_tool_calling(model)
+
+    @pytest.mark.xfail(reason="Retry flaky tool calling behavior")
+    @pytest.mark.retry(count=3, delay=1)
+    async def test_tool_calling_async(self, model: BaseChatModel) -> None:
+        await super().test_tool_calling_async(model)
+
+    @pytest.mark.xfail(reason="Retry flaky tool calling behavior")
+    @pytest.mark.retry(count=3, delay=1)
+    def test_tool_calling_with_no_arguments(self, model: BaseChatModel) -> None:
+        super().test_tool_calling_with_no_arguments(model)
+
+    @property
+    def supports_json_mode(self) -> bool:
+        return True
+
+
+@pytest.mark.parametrize("schema_type", ["pydantic", "typeddict", "json_schema"])
+def test_json_schema(
+    schema_type: Literal["pydantic", "typeddict", "json_schema"],
+) -> None:
+    class JsonSchemaTests(ChatModelIntegrationTests):
+        @property
+        def chat_model_class(self) -> type[ChatGroq]:
+            return ChatGroq
+
+        @property
+        def chat_model_params(self) -> dict:
+            return {"model": "openai/gpt-oss-120b", "rate_limiter": rate_limiter}
+
+        @property
+        def structured_output_kwargs(self) -> dict:
+            return {"method": "json_schema"}
+
+    test_instance = JsonSchemaTests()
+    model = test_instance.chat_model_class(**test_instance.chat_model_params)
+    JsonSchemaTests().test_structured_output(model, schema_type)
+
+```
+
+---
+
+## High-Level Overview
+
+**Module Description:**
+Standard LangChain interface tests.
+
+**Summary:**
+- **Imports**: 7 modules/functions imported
+- **Classes**: 2 class definitions
+- **Functions**: 11 function definitions
+
+---
+
+## Detailed Walkthrough
+
+### Classes
+
+#### `TestGroq` (line 18)
+
+**Methods**: `chat_model_class`, `chat_model_params`, `test_tool_message_histories_list_content`, `test_bind_runnables_as_tools`, `test_tool_calling`, `test_tool_calling_with_no_arguments`, `supports_json_mode`
+
+#### `JsonSchemaTests` (line 64)
+
+**Methods**: `chat_model_class`, `chat_model_params`, `structured_output_kwargs`
+
+### Functions
+
+#### `test_json_schema(schema_type)` (line 61)
+
+#### `chat_model_class(self)` (line 20)
+
+#### `chat_model_params(self)` (line 24)
+
+#### `test_tool_message_histories_list_content(self, model, my_adder_tool)` (line 28)
+
+#### `test_bind_runnables_as_tools(self, model)` (line 37)
+
+#### `test_tool_calling(self, model)` (line 42)
+
+#### `test_tool_calling_with_no_arguments(self, model)` (line 52)
+
+#### `supports_json_mode(self)` (line 56)
+
+#### `chat_model_class(self)` (line 66)
+
+#### `chat_model_params(self)` (line 70)
+
+#### `structured_output_kwargs(self)` (line 74)
+
+### Dependencies
+
+**Imported modules:**
+- `langchain_core.language_models.BaseChatModel`
+- `langchain_core.rate_limiters.InMemoryRateLimiter`
+- `langchain_core.tools.BaseTool`
+- `langchain_groq.ChatGroq`
+- `langchain_tests.integration_tests.ChatModelIntegrationTests`
+- `pytest`
+- `typing.Literal`
+
+---
+
+## Usage & Examples
+
+Import and use this module in your Python code.
+
+---
+
+## Related Files
+
+<!-- Links to related files will be added during index generation -->
+
+---
+
+## Testing & Verification
+
+This is a test file. Run using: `pytest libs/partners/groq/tests/integration_tests/test_standard.py`
+
+---
+
+## Security & Performance Notes
+
+---
+
+*Generated by World's Best Repo Book Generator v1.0.0*
